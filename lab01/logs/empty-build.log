@@ -1,0 +1,41 @@
+Executing(%prep): /bin/sh -e /usr/src/tmp/rpm-tmp.0u95MV
++ umask 022
++ cd /usr/src/RPM/BUILD
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Executing(%build): /bin/sh -e /usr/src/tmp/rpm-tmp.qPirlJ
++ umask 022
++ cd /usr/src/RPM/BUILD
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Executing(%install): /bin/sh -e /usr/src/tmp/rpm-tmp.S9Szig
++ umask 022
++ cd /usr/src/RPM/BUILD
++ /bin/rm -rf /usr/src/tmp/altpkg-avdeeva-empty-buildroot
++ /bin/mkdir -p /usr/src/tmp
++ /bin/mkdir /usr/src/tmp/altpkg-avdeeva-empty-buildroot
++ /usr/lib/eepm-rpm/brp-compress /usr
++ /usr/lib/eepm-rpm/brp-elfperms
++ /usr/lib/eepm-rpm/brp-strip /usr/bin/strip
++ /usr/lib/eepm-rpm/brp-strip-static-archive /usr/bin/strip
++ /usr/lib/eepm-rpm/brp-strip-comment-note /usr/bin/strip /usr/bin/objdump
++ /usr/lib/eepm-rpm/brp-remove-la-files
+Processing files: altpkg-avdeeva-empty-1.0-1.noarch
+Checking for unpackaged file(s): /usr/lib/eepm-rpm/check-files /usr/src/tmp/altpkg-avdeeva-empty-buildroot
+Wrote: /usr/src/RPM/SRPMS/altpkg-avdeeva-empty-1.0-1.src.rpm
+Wrote: /usr/src/RPM/RPMS/noarch/altpkg-avdeeva-empty-1.0-1.noarch.rpm
+Executing(%clean): /bin/sh -e /usr/src/tmp/rpm-tmp.c8IA1E
++ umask 022
++ cd /usr/src/RPM/BUILD
++ /bin/rm -rf /usr/src/tmp/altpkg-avdeeva-empty-buildroot
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Executing(rmbuild): /bin/sh -e /usr/src/tmp/rpm-tmp.zvWPrL
++ umask 022
++ cd /usr/src/RPM/BUILD
++ RPM_EC=0
+++ jobs -p
++ exit 0
