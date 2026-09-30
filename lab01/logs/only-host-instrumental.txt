@@ -1,0 +1,7 @@
+eepm-rpm-build-4.18.2-alt2.x86_64
+git-core-2.50.1-alt1.x86_64
+hasher-1.7.7-alt1.noarch
+hasher-priv-2.0.14-alt1.x86_64
+rpm-build-file-4.26-alt18.x86_64
+tree-2.1.1-alt2.x86_64
+vim-console-9.1.1264-alt1.x86_64

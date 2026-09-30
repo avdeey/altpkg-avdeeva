@@ -1,0 +1,9 @@
+bash-5.2.15-alt1.noarch
+bashrc-1.0-alt1.noarch
+coreutils-9.4.0.75.7f2c97-alt1.x86_64
+libcap-2.69-alt2.x86_64
+libcap-utils-2.69-alt2.x86_64
+rpm-build-4.0.4.215-alt1.x86_64
+rpm-build-perl-0.85-alt6.noarch
+rpm-macros-python-0.43.2-alt1.noarch
+rpm-macros-systemd-6-alt2.noarch

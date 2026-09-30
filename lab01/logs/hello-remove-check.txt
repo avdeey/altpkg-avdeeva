@@ -1,0 +1,14 @@
+[root@localhost .in]# rpm -e altpkg-avdeeva-hello
+<13>Sep 30 04:39:14 rpm: altpkg-avdeeva-hello-1.0-1 1790689802 removed
+                                                                      [root@localhost .in]# 
+[root@localhost .in]# rpm -q altpkg-avdeeva-hello
+package altpkg-avdeeva-hello is not installed
+[root@localhost .in]# which altpkg-avdeeva-hello
+which: no altpkg-avdeeva-hello in (/root/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/sbin:/usr/local/bin:/usr/games)
+[root@localhost .in]# echo "rc=$?"
+rc=1
+[builder@localhost .in]$ altpkg-avdeeva-hello
+-bash: altpkg-avdeeva-hello: command not found
+[builder@localhost .in]$ echo "rc=$?"
+rc=127
+[builder@localhost .in]$ 
