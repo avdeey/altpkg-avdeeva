@@ -1,0 +1,20 @@
+PASS 1 tty control keys
+PASS 1 clear escape bytes
+PASS 1 terminfo differences
+PASS 1 invalid TERM and recovery
+PASS 1 man page overstrikes
+PASS 2 copy source and Makefile
+PASS 2 manual link with and without ncurses
+PASS 2 bad arguments and stderr
+PASS 2 sample matches expected first line
+PASS 2 PTY paging and tty restoration
+PASS 3 build, up-to-date, rebuild, clean
+PASS 3 two make diagnostics
+PASS 5 source archive layout and contents
+PASS 5 spec build dependency
+PASS 4 hasher packager validation
+PASS 5 built package and equivalent screen output
+PASS 6 runtime dependencies and installation
+PASS 7 repository architecture and separate debuginfo
+
+PASS=18 FAIL=0 SKIP=0

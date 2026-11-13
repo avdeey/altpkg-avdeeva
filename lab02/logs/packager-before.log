@@ -1,0 +1,15 @@
+<86>Nov 12 23:14:03 userdel[17451]: delete user 'rooter'
+<86>Nov 12 23:14:03 groupadd[17458]: group added to /etc/group: name=rooter, GID=1001
+<86>Nov 12 23:14:03 groupadd[17458]: group added to /etc/gshadow: name=rooter
+<86>Nov 12 23:14:03 groupadd[17458]: new group: name=rooter, GID=1001
+<86>Nov 12 23:14:03 useradd[17464]: new user: name=rooter, UID=1001, GID=1001, home=/root, shell=/bin/bash, from=none
+<86>Nov 12 23:14:03 userdel[17474]: delete user 'builder'
+<86>Nov 12 23:14:03 groupadd[17481]: group added to /etc/group: name=builder, GID=1002
+<86>Nov 12 23:14:03 groupadd[17481]: group added to /etc/gshadow: name=builder
+<86>Nov 12 23:14:03 groupadd[17481]: new group: name=builder, GID=1002
+<86>Nov 12 23:14:03 useradd[17487]: new user: name=builder, UID=1002, GID=1002, home=/usr/src, shell=/bin/bash, from=none
+/usr/src/in/srpm/lab02-packager-test-1-alt1.src.rpm: wrong packager in CHANGELOGNAME: Avdeeva <t.avdey.01@yandex.ru> 1-alt1
+sisyphus_check: check-changelog ERROR: changelog format violation
+/usr/src/in/srpm/lab02-packager-test-1-alt1.src.rpm: wrong PACKAGER: none
+sisyphus_check: check-packager ERROR: packager name violation
+hsh-rebuild: lab02-packager-test-1-alt1.src.rpm: sisyphus_check failed.

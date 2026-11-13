@@ -1,0 +1,4 @@
+!/logs/*.log
+!/sources/altpkg-avdeeva-show-1.0.tar.gz
+/sources/Show
+/sources/*.o

@@ -1,0 +1,10 @@
+Script started on 2026-11-13 02:46:22+03:00 [COMMAND="hsh-shell --rooter /home/user/hasher-lab02-runtime" TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="158" LINES="37"]
+]0;root@localhost: /.in[?2004h[root@localhost .in]# LC_ALL=C rpm -i ./Show.rpm
+[?2004lerror: Failed dependencies:
+	libncurses.so.6()(64bit) >= set:mi6NHG6g0s3RqjjBDzrrKLVfGium88Hn3jmtGl1 is needed by altpkg-avdeeva-show-1.0-alt1.x86_64
+]0;root@localhost: /.in[?2004h[root@localhost .in]# echo $?
+[?2004l1
+]0;root@localhost: /.in[?2004h[root@localhost .in]# exit 1
+[?2004llogout
+
+Script done on 2026-11-13 02:47:31+03:00 [COMMAND_EXIT_CODE="1"]

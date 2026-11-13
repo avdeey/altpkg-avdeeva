@@ -1,0 +1,23 @@
+<86>Nov 12 23:25:14 userdel[20173]: delete user 'rooter'
+<86>Nov 12 23:25:14 groupadd[20180]: group added to /etc/group: name=rooter, GID=1001
+<86>Nov 12 23:25:15 groupadd[20180]: group added to /etc/gshadow: name=rooter
+<86>Nov 12 23:25:15 groupadd[20180]: new group: name=rooter, GID=1001
+<86>Nov 12 23:25:15 useradd[20186]: new user: name=rooter, UID=1001, GID=1001, home=/root, shell=/bin/bash, from=none
+<86>Nov 12 23:25:15 userdel[20196]: delete user 'builder'
+<86>Nov 12 23:25:15 groupadd[20203]: group added to /etc/group: name=builder, GID=1002
+<86>Nov 12 23:25:15 groupadd[20203]: group added to /etc/gshadow: name=builder
+<86>Nov 12 23:25:15 groupadd[20203]: new group: name=builder, GID=1002
+<86>Nov 12 23:25:15 useradd[20209]: new user: name=builder, UID=1002, GID=1002, home=/usr/src, shell=/bin/bash, from=none
+warning: user user does not exist - using root
+warning: group user does not exist - using root
+Building target platforms: x86_64
+Building for target x86_64
+Wrote: /usr/src/in/nosrpm/lab02-packager-test-1-alt1.src.rpm (w1.gzdio)
+Installing lab02-packager-test-1-alt1.src.rpm
+Building target platforms: x86_64
+Building for target x86_64
+Processing files: lab02-packager-test-1-alt1
+Wrote: /usr/src/RPM/SRPMS/lab02-packager-test-1-alt1.src.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/noarch/lab02-packager-test-1-alt1.noarch.rpm (w2.lzdio)
+0.00user 0.00system 0:00.01elapsed 100%CPU (0avgtext+0avgdata 8676maxresident)k
+0inputs+40outputs (0major+779minor)pagefaults 0swaps

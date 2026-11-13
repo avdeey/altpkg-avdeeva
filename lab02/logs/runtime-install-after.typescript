@@ -1,0 +1,19 @@
+Script started on 2026-11-13 02:51:22+03:00 [COMMAND="hsh-shell --rooter /home/user/hasher-lab02-runtime" TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="158" LINES="37"]
+]0;root@localhost: /.in[?2004h[root@localhost .in]# LC_ALL=C rpm -iv ./Show.rpm
+[?2004lPreparing packages...
+altpkg-avdeeva-show-1.0-alt1.x86_64
+<13>Nov 12 23:51:45 rpm: altpkg-avdeeva-show-1.0-alt1 1794526320 installed
+Running /usr/lib/rpm/posttrans-filetriggers
+]0;root@localhost: /.in[?2004h[root@localhost .in]# echo $?
+[?2004l0
+]0;root@localhost: /.in[?2004h[root@localhost .in]# LC_ALL=C rpm -q altpkg-avdeeva-show libncurses6 libncurses-devel
+[?2004laltpkg-avdeeva-show-1.0-alt1.x86_64
+libncurses6-6.5.20250705-alt1.x86_64
+package libncurses-devel is not installed
+]0;root@localhost: /.in[?2004h[root@localhost .in]# Show sample.txt
+[?2004l[?1049h[22;0;0t[1;37r(B[m[4l[?7h[?1h=[H[2Jsample.txt[2dShow sample line 001[3dShow sample line 002[4dShow sample line 003[5dShow sample line 004[6dShow sample line 005[7dShow sample line 006[8dShow sample line 007[9dShow sample line 008[10dShow sample line 009[11dShow sample line 010[12dShow sample line 011[13dShow sample line 012[14dShow sample line 013[15dShow sample line 014[16dShow sample line 015[17dShow sample line 016[18dShow sample line 017[19dShow sample line 018[20dShow sample line 019[21dShow sample line 020[22dShow sample line 021[23dShow sample line 022[24dShow sample line 023[25dShow sample line 024[26dShow sample line 025[27dShow sample line 026[28dShow sample line 027[29dShow sample line 028[30dShow sample line 029[31dShow sample line 030[32dShow sample line 031[33dShow sample line 032[34dShow sample line 033[35dShow sample line 034[36dShow sample line 035[37dShow sample line 036[37;1H[?1049l[23;0;0t[?1l>]0;root@localhost: /.in[?2004h[root@localhost .in]# echo $?
+[?2004l0
+]0;root@localhost: /.in[?2004h[root@localhost .in]# exit
+[?2004llogout
+
+Script done on 2026-11-13 02:54:09+03:00 [COMMAND_EXIT_CODE="0"]

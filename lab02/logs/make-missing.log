@@ -1,0 +1,3 @@
+make: Entering directory '/home/user/work/altpkg-avdeeva/lab02/sources'
+make: *** No rule to make target 'missing-lab02.c', needed by 'Show.o'.  Stop.
+make: Leaving directory '/home/user/work/altpkg-avdeeva/lab02/sources'

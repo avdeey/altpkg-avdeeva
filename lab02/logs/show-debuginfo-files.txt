@@ -1,0 +1,6 @@
+/usr/lib/debug/.build-id/cc
+/usr/lib/debug/.build-id/cc/026c50db7e77fd7502559c3ca0e107ef8265a3
+/usr/lib/debug/.build-id/cc/026c50db7e77fd7502559c3ca0e107ef8265a3.debug
+/usr/lib/debug/usr/bin/Show.debug
+/usr/src/debug/altpkg-avdeeva-show-1.0
+/usr/src/debug/altpkg-avdeeva-show-1.0/Show.c
