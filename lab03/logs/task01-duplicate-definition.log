@@ -1,0 +1,3 @@
+ld: /tmp/output_bad.o: в функции «duplicated_from_header»:
+output.c:(.text+0x0): повторное определение «duplicated_from_header»; /tmp/main_bad.o:main.c:(.text+0x0): здесь первое определение
+collect2: error: ld returned 1 exit status

@@ -1,0 +1,17 @@
+
+lab03/sources/main.o:
+0000000000000000 T main
+                 U print_help
+                 U print_line
+                 U puts
+
+lab03/sources/output.o:
+                 U fprintf
+                 U line_count
+                 U printf
+000000000000003e T print_help
+0000000000000000 T print_line
+                 U stderr
+
+lab03/sources/counter.o:
+0000000000000000 B line_count
