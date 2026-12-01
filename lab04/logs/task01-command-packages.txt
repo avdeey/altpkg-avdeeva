@@ -1,0 +1,6 @@
+coreutils-9.4.0.75.7f2c97-alt1.x86_64
+coreutils-9.4.0.75.7f2c97-alt1.x86_64
+git-core-2.50.1-alt1.x86_64
+coreutils-9.4.0.75.7f2c97-alt1.x86_64
+coreutils-9.4.0.75.7f2c97-alt1.x86_64
+coreutils-9.4.0.75.7f2c97-alt1.x86_64

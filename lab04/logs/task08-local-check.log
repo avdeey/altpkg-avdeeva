@@ -1,0 +1,26 @@
+PASS 01 pipeline
+PASS 02 temporary-file script
+PASS 03 join under C locale
+PASS 03 sponge output
+PASS 03 plain redirection truncates input
+Added: Read the lab manual
+Added: Prepare sample data
+Added: Verify the package
+Completed: 2
+PASS 04 task list and persistence
+PASS 04 dialog session
+PASS 05 automatic dependency and failed install
+PASS 06 GEAR exports Source0
+PASS 06 GEAR build status
+PASS 07 old build status
+PASS 07 new build status
+PASS 07 old package rejects count
+PASS 07 new package counts one pending task
+
+Hasher
+PASS 05 build environment accessible
+
+Network
+PASS 07 published GEAR tags
+
+PASS 16 / FAIL 0 / SKIP 0

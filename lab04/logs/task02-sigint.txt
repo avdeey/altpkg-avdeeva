@@ -1,0 +1,2 @@
+PID=53873 FILE=/tmp/.private/user/lab04-temp.0UAFCS
+Press Enter to finish.

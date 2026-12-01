@@ -1,0 +1,5 @@
+/usr/src/in/srpm/avdeeva-todo-1.0-alt1.src.rpm: wrong packager in CHANGELOGNAME: avdeey <t.avdey.01@yandex.ru> 1.0-alt1
+sisyphus_check: check-changelog ERROR: changelog format violation
+/usr/src/in/srpm/avdeeva-todo-1.0-alt1.src.rpm: wrong PACKAGER: avdeey <t.avdey.01@yandex.ru>
+sisyphus_check: check-packager ERROR: packager name violation
+hsh-rebuild: avdeeva-todo-1.0-alt1.src.rpm: sisyphus_check failed.

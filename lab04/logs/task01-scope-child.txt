@@ -1,0 +1,1 @@
+declare -x LAB04_SCOPE="child_value"
