@@ -47,4 +47,4 @@ Experiments confirmed shell glob behavior, locale effects, capture substitution,
 | /bin/echo | backslash-t | literal backslash and t |
 | zsh builtin echo | backslash-t | one tab character |
 The observed output depends on each echo implementation and shell option.
-GEAR remote: https://github.com/avdeey/regex-tools-avdeeva.git (publication pending)
+GEAR remote: https://github.com/avdeey/regex-tools-avdeeva.git (published; tag regex-tools-1.0)
