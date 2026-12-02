@@ -1,0 +1,29 @@
+alpha
+alphabet
+beta
+cat
+car
+aaa
+baba
+abcabc
+abcabd
+foo foo
+foo bar
+id_7
+_tmp
+7bad
+0
+42
+007
+-5
+ab.txt
+ax.txt
+aaXtxt
+file123
+(a){2}
+x+y
+red red red
+ two words 
+ёж
+Москва
+abc Москва
