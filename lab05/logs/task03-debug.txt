@@ -1,0 +1,31 @@
+Breakpoint 1 at 0x1176: file lab05/sources/wrong-target.c, line 7.
+Breakpoint 2 at 0x1154: file lab05/sources/wrong-target.c, line 4.
+Missing separate debuginfo for /lib64/ld-linux-x86-64.so.2.
+Try to install the hash file /usr/lib/debug/.build-id/62/429d699c6000d36d1a89b6a7def69e8ce8144a.debug
+Missing separate debuginfo for /lib64/libc.so.6.
+Try to install the hash file /usr/lib/debug/.build-id/16/9e9c77efa2e23950e429aa9b36a179832d8ae6.debug
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+
+Breakpoint 1, calculate (base=10, amount=5) at lab05/sources/wrong-target.c:7
+7	{
+$1 = (int *) 0x7fffffffe464
+$2 = (int *) 0x7fffffffe460
+
+Breakpoint 2, change (target=0x7fffffffe460, amount=5) at lab05/sources/wrong-target.c:4
+4	    *target += amount;
+$3 = (int *) 0x7fffffffe460
+0x7fffffffe460:	10
+#0  change (target=0x7fffffffe460, amount=5) at lab05/sources/wrong-target.c:4
+#1  0x00005555555551a2 in calculate (base=10, amount=5) at lab05/sources/wrong-target.c:10
+#2  0x00005555555551ce in main () at lab05/sources/wrong-target.c:15
+#1  0x00005555555551a2 in calculate (base=10, amount=5) at lab05/sources/wrong-target.c:10
+10	    change(&scratch, amount);
+base = 10
+amount = 5
+#0  change (target=0x7fffffffe460, amount=5) at lab05/sources/wrong-target.c:4
+4	    *target += amount;
+target = 0x7fffffffe460
+amount = 5
+10
+[Inferior 1 (process 3922) exited normally]

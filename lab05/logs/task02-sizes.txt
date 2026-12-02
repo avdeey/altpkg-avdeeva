@@ -1,0 +1,3 @@
+/tmp/avdeeva-lab05-plain 18728
+/tmp/avdeeva-lab05-o0 20280
+/tmp/avdeeva-lab05-o2 21808

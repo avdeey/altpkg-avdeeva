@@ -1,0 +1,210 @@
+
+/tmp/avdeeva-lab05-progression:     формат файла elf64-x86-64
+
+
+Дизассемблирование раздела .text:
+
+0000000000001090 <_start>:
+    1090:	31 ed                	xor    %ebp,%ebp
+    1092:	49 89 d1             	mov    %rdx,%r9
+    1095:	5e                   	pop    %rsi
+    1096:	48 89 e2             	mov    %rsp,%rdx
+    1099:	48 83 e4 f0          	and    $0xfffffffffffffff0,%rsp
+    109d:	50                   	push   %rax
+    109e:	54                   	push   %rsp
+    109f:	45 31 c0             	xor    %r8d,%r8d
+    10a2:	31 c9                	xor    %ecx,%ecx
+    10a4:	48 8d 3d 4e 01 00 00 	lea    0x14e(%rip),%rdi        # 11f9 <main>
+    10ab:	ff 15 27 2f 00 00    	call   *0x2f27(%rip)        # 3fd8 <__libc_start_main@GLIBC_2.34>
+    10b1:	f4                   	hlt
+    10b2:	66 2e 0f 1f 84 00 00 00 00 00 	cs nopw 0x0(%rax,%rax,1)
+    10bc:	0f 1f 40 00          	nopl   0x0(%rax)
+
+00000000000010c0 <deregister_tm_clones>:
+    10c0:	48 8d 3d 41 2f 00 00 	lea    0x2f41(%rip),%rdi        # 4008 <__TMC_END__>
+    10c7:	48 8d 05 3a 2f 00 00 	lea    0x2f3a(%rip),%rax        # 4008 <__TMC_END__>
+    10ce:	48 39 f8             	cmp    %rdi,%rax
+    10d1:	74 15                	je     10e8 <deregister_tm_clones+0x28>
+    10d3:	48 8b 05 06 2f 00 00 	mov    0x2f06(%rip),%rax        # 3fe0 <_ITM_deregisterTMCloneTable@Base>
+    10da:	48 85 c0             	test   %rax,%rax
+    10dd:	74 09                	je     10e8 <deregister_tm_clones+0x28>
+    10df:	ff e0                	jmp    *%rax
+    10e1:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+    10e8:	c3                   	ret
+    10e9:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+
+00000000000010f0 <register_tm_clones>:
+    10f0:	48 8d 3d 11 2f 00 00 	lea    0x2f11(%rip),%rdi        # 4008 <__TMC_END__>
+    10f7:	48 8d 35 0a 2f 00 00 	lea    0x2f0a(%rip),%rsi        # 4008 <__TMC_END__>
+    10fe:	48 29 fe             	sub    %rdi,%rsi
+    1101:	48 89 f0             	mov    %rsi,%rax
+    1104:	48 c1 ee 3f          	shr    $0x3f,%rsi
+    1108:	48 c1 f8 03          	sar    $0x3,%rax
+    110c:	48 01 c6             	add    %rax,%rsi
+    110f:	48 d1 fe             	sar    %rsi
+    1112:	74 14                	je     1128 <register_tm_clones+0x38>
+    1114:	48 8b 05 d5 2e 00 00 	mov    0x2ed5(%rip),%rax        # 3ff0 <_ITM_registerTMCloneTable@Base>
+    111b:	48 85 c0             	test   %rax,%rax
+    111e:	74 08                	je     1128 <register_tm_clones+0x38>
+    1120:	ff e0                	jmp    *%rax
+    1122:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+    1128:	c3                   	ret
+    1129:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+
+0000000000001130 <__do_global_dtors_aux>:
+    1130:	f3 0f 1e fa          	endbr64
+    1134:	80 3d c9 2e 00 00 00 	cmpb   $0x0,0x2ec9(%rip)        # 4004 <completed.0>
+    113b:	75 2b                	jne    1168 <__do_global_dtors_aux+0x38>
+    113d:	55                   	push   %rbp
+    113e:	48 83 3d b2 2e 00 00 00 	cmpq   $0x0,0x2eb2(%rip)        # 3ff8 <__cxa_finalize@GLIBC_2.2.5>
+    1146:	48 89 e5             	mov    %rsp,%rbp
+    1149:	74 0c                	je     1157 <__do_global_dtors_aux+0x27>
+    114b:	48 8d 3d 4e 2c 00 00 	lea    0x2c4e(%rip),%rdi        # 3da0 <__dso_handle>
+    1152:	e8 29 ff ff ff       	call   1080 <__cxa_finalize@plt>
+    1157:	e8 64 ff ff ff       	call   10c0 <deregister_tm_clones>
+    115c:	c6 05 a1 2e 00 00 01 	movb   $0x1,0x2ea1(%rip)        # 4004 <completed.0>
+    1163:	5d                   	pop    %rbp
+    1164:	c3                   	ret
+    1165:	0f 1f 00             	nopl   (%rax)
+    1168:	c3                   	ret
+    1169:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+
+0000000000001170 <frame_dummy>:
+    1170:	f3 0f 1e fa          	endbr64
+    1174:	e9 77 ff ff ff       	jmp    10f0 <register_tm_clones>
+
+0000000000001179 <progress>:
+    1179:	55                   	push   %rbp
+    117a:	48 89 e5             	mov    %rsp,%rbp
+    117d:	48 83 ec 30          	sub    $0x30,%rsp
+    1181:	89 7d dc             	mov    %edi,-0x24(%rbp)
+    1184:	89 75 d8             	mov    %esi,-0x28(%rbp)
+    1187:	89 55 d4             	mov    %edx,-0x2c(%rbp)
+    118a:	8b 45 dc             	mov    -0x24(%rbp),%eax
+    118d:	48 98                	cltq
+    118f:	48 89 45 e8          	mov    %rax,-0x18(%rbp)
+    1193:	48 c7 45 f0 00 00 00 00 	movq   $0x0,-0x10(%rbp)
+    119b:	eb 31                	jmp    11ce <progress+0x55>
+    119d:	48 8b 45 e8          	mov    -0x18(%rbp),%rax
+    11a1:	48 89 45 f8          	mov    %rax,-0x8(%rbp)
+    11a5:	48 8b 45 f8          	mov    -0x8(%rbp),%rax
+    11a9:	48 89 c6             	mov    %rax,%rsi
+    11ac:	48 8d 05 55 0e 00 00 	lea    0xe55(%rip),%rax        # 2008 <_IO_stdin_used+0x8>
+    11b3:	48 89 c7             	mov    %rax,%rdi
+    11b6:	b8 00 00 00 00       	mov    $0x0,%eax
+    11bb:	e8 a0 fe ff ff       	call   1060 <printf@plt>
+    11c0:	48 83 45 f0 01       	addq   $0x1,-0x10(%rbp)
+    11c5:	8b 45 d4             	mov    -0x2c(%rbp),%eax
+    11c8:	48 98                	cltq
+    11ca:	48 01 45 e8          	add    %rax,-0x18(%rbp)
+    11ce:	83 7d d4 00          	cmpl   $0x0,-0x2c(%rbp)
+    11d2:	7e 0e                	jle    11e2 <progress+0x69>
+    11d4:	8b 45 d8             	mov    -0x28(%rbp),%eax
+    11d7:	48 98                	cltq
+    11d9:	48 39 45 e8          	cmp    %rax,-0x18(%rbp)
+    11dd:	0f 9e c0             	setle  %al
+    11e0:	eb 0c                	jmp    11ee <progress+0x75>
+    11e2:	8b 45 d8             	mov    -0x28(%rbp),%eax
+    11e5:	48 98                	cltq
+    11e7:	48 39 45 e8          	cmp    %rax,-0x18(%rbp)
+    11eb:	0f 9d c0             	setge  %al
+    11ee:	84 c0                	test   %al,%al
+    11f0:	75 ab                	jne    119d <progress+0x24>
+    11f2:	b8 00 00 00 00       	mov    $0x0,%eax
+    11f7:	c9                   	leave
+    11f8:	c3                   	ret
+
+00000000000011f9 <main>:
+    11f9:	55                   	push   %rbp
+    11fa:	48 89 e5             	mov    %rsp,%rbp
+    11fd:	48 83 ec 40          	sub    $0x40,%rsp
+    1201:	89 7d cc             	mov    %edi,-0x34(%rbp)
+    1204:	48 89 75 c0          	mov    %rsi,-0x40(%rbp)
+    1208:	64 48 8b 04 25 28 00 00 00 	mov    %fs:0x28,%rax
+    1211:	48 89 45 f8          	mov    %rax,-0x8(%rbp)
+    1215:	31 c0                	xor    %eax,%eax
+    1217:	c7 45 ec 00 00 00 00 	movl   $0x0,-0x14(%rbp)
+    121e:	c7 45 f0 00 00 00 00 	movl   $0x0,-0x10(%rbp)
+    1225:	c7 45 f4 01 00 00 00 	movl   $0x1,-0xc(%rbp)
+    122c:	83 7d cc 01          	cmpl   $0x1,-0x34(%rbp)
+    1230:	75 19                	jne    124b <main+0x52>
+    1232:	48 8d 05 d7 0d 00 00 	lea    0xdd7(%rip),%rax        # 2010 <_IO_stdin_used+0x10>
+    1239:	48 89 c7             	mov    %rax,%rdi
+    123c:	e8 ff fd ff ff       	call   1040 <puts@plt>
+    1241:	b8 00 00 00 00       	mov    $0x0,%eax
+    1246:	e9 fb 00 00 00       	jmp    1346 <main+0x14d>
+    124b:	83 7d cc 04          	cmpl   $0x4,-0x34(%rbp)
+    124f:	7e 0a                	jle    125b <main+0x62>
+    1251:	b8 02 00 00 00       	mov    $0x2,%eax
+    1256:	e9 eb 00 00 00       	jmp    1346 <main+0x14d>
+    125b:	c7 45 d4 01 00 00 00 	movl   $0x1,-0x2c(%rbp)
+    1262:	e9 b3 00 00 00       	jmp    131a <main+0x121>
+    1267:	e8 c4 fd ff ff       	call   1030 <__errno_location@plt>
+    126c:	c7 00 00 00 00 00    	movl   $0x0,(%rax)
+    1272:	8b 45 d4             	mov    -0x2c(%rbp),%eax
+    1275:	48 98                	cltq
+    1277:	48 8d 14 c5 00 00 00 00 	lea    0x0(,%rax,8),%rdx
+    127f:	48 8b 45 c0          	mov    -0x40(%rbp),%rax
+    1283:	48 01 d0             	add    %rdx,%rax
+    1286:	48 8b 00             	mov    (%rax),%rax
+    1289:	48 8d 4d d8          	lea    -0x28(%rbp),%rcx
+    128d:	ba 0a 00 00 00       	mov    $0xa,%edx
+    1292:	48 89 ce             	mov    %rcx,%rsi
+    1295:	48 89 c7             	mov    %rax,%rdi
+    1298:	e8 d3 fd ff ff       	call   1070 <strtol@plt>
+    129d:	48 89 45 e0          	mov    %rax,-0x20(%rbp)
+    12a1:	e8 8a fd ff ff       	call   1030 <__errno_location@plt>
+    12a6:	8b 00                	mov    (%rax),%eax
+    12a8:	85 c0                	test   %eax,%eax
+    12aa:	75 46                	jne    12f2 <main+0xf9>
+    12ac:	8b 45 d4             	mov    -0x2c(%rbp),%eax
+    12af:	48 98                	cltq
+    12b1:	48 8d 14 c5 00 00 00 00 	lea    0x0(,%rax,8),%rdx
+    12b9:	48 8b 45 c0          	mov    -0x40(%rbp),%rax
+    12bd:	48 01 d0             	add    %rdx,%rax
+    12c0:	48 8b 10             	mov    (%rax),%rdx
+    12c3:	48 8b 45 d8          	mov    -0x28(%rbp),%rax
+    12c7:	48 39 c2             	cmp    %rax,%rdx
+    12ca:	74 26                	je     12f2 <main+0xf9>
+    12cc:	48 8b 45 d8          	mov    -0x28(%rbp),%rax
+    12d0:	0f b6 00             	movzbl (%rax),%eax
+    12d3:	84 c0                	test   %al,%al
+    12d5:	75 1b                	jne    12f2 <main+0xf9>
+    12d7:	48 b8 ff ff ff 7f ff ff ff ff 	movabs $0xffffffff7fffffff,%rax
+    12e1:	48 39 45 e0          	cmp    %rax,-0x20(%rbp)
+    12e5:	7e 0b                	jle    12f2 <main+0xf9>
+    12e7:	b8 00 00 00 80       	mov    $0x80000000,%eax
+    12ec:	48 39 45 e0          	cmp    %rax,-0x20(%rbp)
+    12f0:	7c 07                	jl     12f9 <main+0x100>
+    12f2:	b8 02 00 00 00       	mov    $0x2,%eax
+    12f7:	eb 4d                	jmp    1346 <main+0x14d>
+    12f9:	83 7d cc 02          	cmpl   $0x2,-0x34(%rbp)
+    12fd:	74 08                	je     1307 <main+0x10e>
+    12ff:	8b 45 d4             	mov    -0x2c(%rbp),%eax
+    1302:	83 e8 01             	sub    $0x1,%eax
+    1305:	eb 05                	jmp    130c <main+0x113>
+    1307:	b8 01 00 00 00       	mov    $0x1,%eax
+    130c:	48 8b 55 e0          	mov    -0x20(%rbp),%rdx
+    1310:	48 98                	cltq
+    1312:	89 54 85 ec          	mov    %edx,-0x14(%rbp,%rax,4)
+    1316:	83 45 d4 01          	addl   $0x1,-0x2c(%rbp)
+    131a:	8b 45 d4             	mov    -0x2c(%rbp),%eax
+    131d:	3b 45 cc             	cmp    -0x34(%rbp),%eax
+    1320:	0f 8c 41 ff ff ff    	jl     1267 <main+0x6e>
+    1326:	8b 45 f4             	mov    -0xc(%rbp),%eax
+    1329:	85 c0                	test   %eax,%eax
+    132b:	75 07                	jne    1334 <main+0x13b>
+    132d:	b8 02 00 00 00       	mov    $0x2,%eax
+    1332:	eb 12                	jmp    1346 <main+0x14d>
+    1334:	8b 55 f4             	mov    -0xc(%rbp),%edx
+    1337:	8b 4d f0             	mov    -0x10(%rbp),%ecx
+    133a:	8b 45 ec             	mov    -0x14(%rbp),%eax
+    133d:	89 ce                	mov    %ecx,%esi
+    133f:	89 c7                	mov    %eax,%edi
+    1341:	e8 33 fe ff ff       	call   1179 <progress>
+    1346:	48 8b 55 f8          	mov    -0x8(%rbp),%rdx
+    134a:	64 48 2b 14 25 28 00 00 00 	sub    %fs:0x28,%rdx
+    1353:	74 05                	je     135a <main+0x161>
+    1355:	e8 f6 fc ff ff       	call   1050 <__stack_chk_fail@plt>
+    135a:	c9                   	leave
+    135b:	c3                   	ret

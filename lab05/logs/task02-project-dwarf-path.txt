@@ -1,0 +1,2 @@
+    <1c2>   DW_AT_name        : (line_strp) (offset: 0xde): lab05/sources/progression.c
+    <1c6>   DW_AT_comp_dir    : (line_strp) (offset: 0xb9): /home/user/work/altpkg-avdeeva-lab05

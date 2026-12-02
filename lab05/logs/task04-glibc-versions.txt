@@ -1,0 +1,2 @@
+glibc-core 6:2.38.0.223.f053ff-alt1.p11.1.x86_64
+glibc-core-debuginfo 6:2.38.0.223.f053ff-alt1.p11.1.x86_64

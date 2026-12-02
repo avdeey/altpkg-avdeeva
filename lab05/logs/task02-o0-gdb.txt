@@ -1,0 +1,25 @@
+2	#include <limits.h>
+3	#include <stdio.h>
+4	#include <stdlib.h>
+5	
+6	int progress(int first, int last, int step)
+7	{
+8	    long long value = first;
+9	    unsigned long long index = 0;
+10	
+11	    for (; step > 0 ? value <= last : value >= last; value += step) {
+Breakpoint 1 at 0x118a: file lab05/sources/progression.c, line 8.
+Missing separate debuginfo for /lib64/ld-linux-x86-64.so.2.
+Try to install the hash file /usr/lib/debug/.build-id/62/429d699c6000d36d1a89b6a7def69e8ce8144a.debug
+Missing separate debuginfo for /lib64/libc.so.6.
+Try to install the hash file /usr/lib/debug/.build-id/16/9e9c77efa2e23950e429aa9b36a179832d8ae6.debug
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+
+Breakpoint 1, progress (first=2, last=8, step=3) at lab05/sources/progression.c:8
+8	    long long value = first;
+9	    unsigned long long index = 0;
+11	    for (; step > 0 ? value <= last : value >= last; value += step) {
+value = 2
+index = 0
+12	        long long term = value;

@@ -1,0 +1,15 @@
+make: вход в каталог «/home/user/work/altpkg-avdeeva-lab05/lab05/sources»
+LC_ALL=C gdb -nx -q -batch -iex 'set debuginfod enabled off' -x ../gdb/conditional.gdb build/progression > build/conditional.log 2>&1
+LC_ALL=C gdb -nx -q -batch -iex 'set debuginfod enabled off' -x ../gdb/range.gdb build/progression > build/range.log 2>&1
+grep -h '^CHECK ' build/conditional.log build/range.log > build/gdb.actual
+diff -u /tmp/avdeeva-lab05-bad.expected build/gdb.actual
+--- /tmp/avdeeva-lab05-bad.expected	2026-12-01 16:15:45.971540613 +0300
++++ build/gdb.actual	2026-12-01 16:16:41.681544354 +0300
+@@ -1,4 +1,4 @@
+-CHECK condition index=1 term=99 step=3
++CHECK condition index=1 term=5 step=3
+ CHECK range index=1 term=5
+ CHECK range index=2 term=8
+ CHECK range index=3 term=11
+make: *** [Makefile:16: check] Error 1
+make: выход из каталога «/home/user/work/altpkg-avdeeva-lab05/lab05/sources»

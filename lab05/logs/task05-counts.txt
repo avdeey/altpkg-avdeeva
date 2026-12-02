@@ -1,0 +1,4 @@
+  4 lab05/sources/build/gdb.actual
+  4 /tmp/avdeeva-lab05-check2/gdb.actual
+  4 /tmp/avdeeva-lab05-check3/gdb.actual
+ 12 итого

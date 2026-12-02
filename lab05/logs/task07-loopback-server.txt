@@ -1,0 +1,7 @@
+Listening on 127.0.0.1:23455
+Client: 127.0.0.1
+gdbserver: /proc is not accessible.
+stdin/stdout redirected
+Process /tmp/lab05-progression created; pid = 14154
+Remote debugging using stdio
+Killing process(es): 14154

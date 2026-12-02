@@ -1,0 +1,17 @@
+warning: Selected architecture i386:x86-64 is not compatible with reported target architecture i386
+warning: Architecture rejected target-supplied description
+Invalid hex digit 59
+The program is not being run.
+warning: Source file is more recent than executable.
+The program is not being run.
+Breakpoint 1 at 0x1208: file /home/user/work/altpkg-avdeeva-lab05/lab05/sources/progression.c, line 20.
+6	int progress(int first, int last, int step)
+7	{
+8	    long long value = first;
+9	    unsigned long long index = 0;
+10	
+11	    for (; step > 0 ? value <= last : value >= last; value += step) {
+12	        long long term = value;
+13	        printf("%lld\n", term);
+14	        ++index;
+15	    }

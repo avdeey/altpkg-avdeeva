@@ -1,0 +1,38 @@
+Temporary breakpoint 1 at 0x1208: file /home/user/work/altpkg-avdeeva-lab05/lab05/sources/progression.c, line 20.
+Missing separate debuginfo for /lib64/ld-linux-x86-64.so.2.
+Try to install the hash file /usr/lib/debug/.build-id/62/429d699c6000d36d1a89b6a7def69e8ce8144a.debug
+Missing separate debuginfo for /lib64/libc.so.6.
+Try to install the hash file /usr/lib/debug/.build-id/16/9e9c77efa2e23950e429aa9b36a179832d8ae6.debug
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+warning: 20	/home/user/work/altpkg-avdeeva-lab05/lab05/sources/progression.c: No such file or directory
+
+Temporary breakpoint 1, main (argc=4, argv=0x7fffffffed28) at /home/user/work/altpkg-avdeeva-lab05/lab05/sources/progression.c:20
+process 9499
+Mapped address spaces:
+
+          Start Addr           End Addr       Size     Offset  Perms  objfile
+      0x555555554000     0x555555555000     0x1000        0x0  r--p   /tmp/lab05-progression
+      0x555555555000     0x555555556000     0x1000     0x1000  r-xp   /tmp/lab05-progression
+      0x555555556000     0x555555557000     0x1000     0x2000  r--p   /tmp/lab05-progression
+      0x555555557000     0x555555558000     0x1000     0x2000  r--p   /tmp/lab05-progression
+      0x555555558000     0x555555559000     0x1000     0x3000  rw-p   /tmp/lab05-progression
+      0x7ffff7dd4000     0x7ffff7dd7000     0x3000        0x0  rw-p   
+      0x7ffff7dd7000     0x7ffff7dfd000    0x26000        0x0  r--p   /usr/lib64/libc.so.6
+      0x7ffff7dfd000     0x7ffff7f57000   0x15a000    0x26000  r-xp   /usr/lib64/libc.so.6
+      0x7ffff7f57000     0x7ffff7fac000    0x55000   0x180000  r--p   /usr/lib64/libc.so.6
+      0x7ffff7fac000     0x7ffff7fb0000     0x4000   0x1d4000  r--p   /usr/lib64/libc.so.6
+      0x7ffff7fb0000     0x7ffff7fb2000     0x2000   0x1d8000  rw-p   /usr/lib64/libc.so.6
+      0x7ffff7fb2000     0x7ffff7fc1000     0xf000        0x0  rw-p   
+      0x7ffff7fc3000     0x7ffff7fc7000     0x4000        0x0  r--p   [vvar]
+      0x7ffff7fc7000     0x7ffff7fc9000     0x2000        0x0  r-xp   [vdso]
+      0x7ffff7fc9000     0x7ffff7fca000     0x1000        0x0  r--p   /usr/lib64/ld-linux-x86-64.so.2
+      0x7ffff7fca000     0x7ffff7ff0000    0x26000     0x1000  r-xp   /usr/lib64/ld-linux-x86-64.so.2
+      0x7ffff7ff0000     0x7ffff7ffb000     0xb000    0x27000  r--p   /usr/lib64/ld-linux-x86-64.so.2
+      0x7ffff7ffb000     0x7ffff7ffd000     0x2000    0x31000  r--p   /usr/lib64/ld-linux-x86-64.so.2
+      0x7ffff7ffd000     0x7ffff7fff000     0x2000    0x33000  rw-p   /usr/lib64/ld-linux-x86-64.so.2
+      0x7ffffffde000     0x7ffffffff000    0x21000        0x0  rw-p   [stack]
+2
+5
+8
+[Inferior 1 (process 9499) exited normally]

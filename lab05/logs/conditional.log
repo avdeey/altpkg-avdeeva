@@ -1,0 +1,7 @@
+Breakpoint 1 at 0x11a5: file progression.c, line 13.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+#0  progress (first=2, last=14, step=3) at progression.c:13
+#1  0x0000555555555346 in main (argc=4, argv=0x7fffffffe4d8) at progression.c:41
+CHECK condition index=1 term=5 step=3
+[Inferior 1 (process 4598) exited normally]

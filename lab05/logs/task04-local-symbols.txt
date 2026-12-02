@@ -1,0 +1,10 @@
+Temporary breakpoint 1 at 0x1208: file lab05/sources/progression.c, line 20.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+
+Temporary breakpoint 1, main (argc=1, argv=0x7fffffffe588) at lab05/sources/progression.c:20
+20	{
+From                To                  Syms Read   Shared Object Library
+0x00007ffff7fca000  0x00007ffff7fef7f1  Yes         /lib64/ld-linux-x86-64.so.2
+0x00007ffff7de9400  0x00007ffff7f420fd  Yes         /lib64/libc.so.6
+Line 311 of "../csu/libc-start.c" starts at address 0x7ffff7deacc0 <__libc_start_main_impl> and ends at 0x7ffff7deacd6 <__libc_start_main_impl+22>.

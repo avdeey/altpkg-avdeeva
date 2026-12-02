@@ -1,0 +1,12 @@
+Temporary breakpoint 1 at 0x1208: file /home/user/work/altpkg-avdeeva-lab05/lab05/sources/progression.c, line 20.
+warning: /proc is not accessible.
+warning: opening /proc/self/mem file failed: No such file or directory (2)
+warning: opening /proc/PID/mem file for lwp 7686.7686 failed: No such file or directory (2)
+Missing separate debuginfo for /lib64/ld-linux-x86-64.so.2.
+Try to install the hash file /usr/lib/debug/.build-id/62/429d699c6000d36d1a89b6a7def69e8ce8144a.debug
+Warning:
+Cannot insert breakpoint 1.
+Cannot access memory at address 0x11f9
+
+warning: unable to open /proc file '/proc/7686/maps'
+process 7686
