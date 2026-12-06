@@ -1,0 +1,31 @@
+      3415:	find library=libc.so.6 [0]; searching
+      3415:	 search cache=/etc/ld.so.cache
+      3415:	  trying file=/lib64/libc.so.6
+      3415:	
+      3415:	
+      3415:	calling init: /lib64/ld-linux-x86-64.so.2
+      3415:	
+      3415:	
+      3415:	calling init: /lib64/libc.so.6
+      3415:	
+      3415:	
+      3415:	calling init: ./lab07/sources/libfixedrand.so
+      3415:	
+      3415:	
+      3415:	initialize program: ./lab07/sources/rand-demo
+      3415:	
+      3415:	
+      3415:	transferring control: ./lab07/sources/rand-demo
+      3415:	
+      3415:	
+      3415:	calling fini:  [0]
+      3415:	
+      3415:	
+      3415:	calling fini: ./lab07/sources/libfixedrand.so [0]
+      3415:	
+      3415:	
+      3415:	calling fini: /lib64/libc.so.6 [0]
+      3415:	
+      3415:	
+      3415:	calling fini: /lib64/ld-linux-x86-64.so.2 [0]
+      3415:	

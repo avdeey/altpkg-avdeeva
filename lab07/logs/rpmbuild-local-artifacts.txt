@@ -1,0 +1,8 @@
+/tmp/rpmbuild-lab07/RPMS/x86_64:
+итого 20K
+-rw-r--r-- 1 user user 5,3K дек  6 22:01 altpkg-lab07-trace-1.0-alt1.x86_64.rpm
+-rw-r--r-- 1 user user  11K дек  6 22:01 altpkg-lab07-trace-debuginfo-1.0-alt1.x86_64.rpm
+
+/tmp/rpmbuild-lab07/SRPMS:
+итого 8,0K
+-rw-r--r-- 1 user user 5,0K дек  6 22:01 altpkg-lab07-trace-1.0-alt1.src.rpm

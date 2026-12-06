@@ -1,0 +1,2 @@
+openat(AT_FDCWD, "/usr/lib/locale/ru_RU.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
++++ exited with 0 +++

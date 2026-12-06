@@ -1,0 +1,2 @@
+rt_sigaction(SIGUSR1, {sa_handler=0x55c4d72a21f9, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fec4be81a20}, NULL, 8) = -1 EPERM (Операция не позволена) (INJECTED)
++++ exited with 3 +++

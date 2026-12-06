@@ -1,0 +1,8 @@
+3180  execve("/usr/bin/sh", ["sh", "-c", "ls >/dev/null; uname >/dev/null"], 0x7fffe7eb9038 /* 62 vars */) = 0
+3181  execve("/usr/bin/ls", ["ls"], 0x564040d5b9e0 /* 62 vars */) = 0
+3181  +++ exited with 0 +++
+3180  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=3181, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+3182  execve("/usr/bin/uname", ["uname"], 0x564040d5f1a0 /* 62 vars */) = 0
+3182  +++ exited with 0 +++
+3180  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=3182, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+3180  +++ exited with 0 +++

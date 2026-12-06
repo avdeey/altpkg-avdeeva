@@ -1,0 +1,25 @@
+      3414:	find library=libc.so.6 [0]; searching
+      3414:	 search cache=/etc/ld.so.cache
+      3414:	  trying file=/lib64/libc.so.6
+      3414:	
+      3414:	
+      3414:	calling init: /lib64/ld-linux-x86-64.so.2
+      3414:	
+      3414:	
+      3414:	calling init: /lib64/libc.so.6
+      3414:	
+      3414:	
+      3414:	initialize program: ./lab07/sources/rand-demo
+      3414:	
+      3414:	
+      3414:	transferring control: ./lab07/sources/rand-demo
+      3414:	
+      3414:	
+      3414:	calling fini:  [0]
+      3414:	
+      3414:	
+      3414:	calling fini: /lib64/libc.so.6 [0]
+      3414:	
+      3414:	
+      3414:	calling fini: /lib64/ld-linux-x86-64.so.2 [0]
+      3414:	
