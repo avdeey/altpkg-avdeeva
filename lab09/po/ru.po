@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lab 09\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 19:31+0300\n"
+"POT-Creation-Date: 2026-12-10 19:35+0300\n"
 "PO-Revision-Date: 2026-12-10 19:31+0300\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -21,16 +21,19 @@ msgstr ""
 
 #. TRANSLATORS: Greeting at the beginning of the inventory.
 #: src/main.c:14
-msgid "Welcome to the inventory."
-msgstr "Добро пожаловать в список товаров."
+msgid "Welcome to the revised inventory."
+msgstr "Добро пожаловать в обновлённый список товаров."
 
-#. TRANSLATORS: The old manifest is no longer active.
+#. TRANSLATORS: Status of the items.
 #: src/main.c:16
-msgid "The old manifest is archived."
-msgstr "Старая опись помещена в архив."
+msgid "Items are ready for inspection."
+msgstr "Товары готовы к проверке."
 
 #. TRANSLATORS: %lu is the number of items.
 #: src/main.c:19
 #, c-format
 msgid "Item count: %lu\n"
 msgstr "Количество товаров: %lu\n"
+
+#~ msgid "The old manifest is archived."
+#~ msgstr "Старая опись помещена в архив."

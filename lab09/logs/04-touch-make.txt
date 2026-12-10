@@ -1,0 +1,7 @@
+cc -Wall -Wextra -DTEXT_DOMAIN='"inventory-lab09"' -DLOCALE_DIR='"/home/user/work/altpkg-lab09/lab09/locale-b"' -o inventory src/main.c
+xgettext --from-code=UTF-8 -k_ -kngettext:1,2 -cTRANSLATORS: -o po/inventory-lab09.pot src/main.c
+msgmerge --quiet --update --backup=none po/ru.po po/inventory-lab09.pot
+touch po/ru.po
+mkdir -p /home/user/work/altpkg-lab09/lab09/locale-b/ru/LC_MESSAGES
+msgfmt --check --statistics -o /home/user/work/altpkg-lab09/lab09/locale-b/ru/LC_MESSAGES/inventory-lab09.mo po/ru.po
+3 translated messages.

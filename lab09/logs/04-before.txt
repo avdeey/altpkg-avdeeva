@@ -1,0 +1,5 @@
+Welcome to the revised inventory.
+Items are ready for inspection.
+Количество товаров: 1
+Количество товаров: 2
+Количество товаров: 3
