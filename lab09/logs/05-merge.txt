@@ -1,0 +1,3 @@
+xgettext --from-code=UTF-8 -k_ -kngettext:1,2 -cTRANSLATORS: -o po/inventory-lab09.pot src/main.c
+msgmerge --quiet --update --backup=none po/ru.po po/inventory-lab09.pot
+touch po/ru.po

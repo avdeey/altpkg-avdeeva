@@ -1,0 +1,7 @@
+cc -Wall -Wextra -DTEXT_DOMAIN='"inventory-lab09"' -DLOCALE_DIR='"/home/user/work/altpkg-lab09/lab09/locale-b"' -o inventory src/main.c
+mkdir -p /home/user/work/altpkg-lab09/lab09/locale-b/ru/LC_MESSAGES
+msgfmt --check --statistics -o /home/user/work/altpkg-lab09/lab09/locale-b/ru/LC_MESSAGES/inventory-lab09.mo po/ru.po
+po/ru.po:45: format specifications in 'msgid' and 'msgstr' for argument 1 are not the same
+msgfmt: found 1 fatal error
+4 translated messages.
+make: *** [Makefile:20: /home/user/work/altpkg-lab09/lab09/locale-b/ru/LC_MESSAGES/inventory-lab09.mo] Error 1

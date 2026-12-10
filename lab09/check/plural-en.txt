@@ -1,0 +1,21 @@
+Welcome to the revised inventory.
+Items are ready for inspection.
+0 items
+1 item
+2 items
+3 items
+4 items
+5 items
+11 items
+12 items
+13 items
+14 items
+21 items
+22 items
+24 items
+25 items
+101 items
+111 items
+112 items
+113 items
+114 items
