@@ -1,0 +1,5 @@
+check/glob/a1.txt
+check/glob/a10.txt
+check/glob/a2.txt
+check/glob/ab.txt
+check/glob/ax.txt

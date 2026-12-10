@@ -1,0 +1,1 @@
+uid=1000(user) gid=1000(user) группы=1000(user),10(wheel),14(uucp),19(proc),22(cdrom),36(vmusers),71(floppy),80(cdwriter),81(audio),83(radio),100(users),944(hashman),951(usershares),959(camera),965(fuse),978(video),988(vboxsf),989(vboxadd),997(xgrp),998(scanner),1001(user_a),1002(user_b),1003(user_c),1004(user_d)

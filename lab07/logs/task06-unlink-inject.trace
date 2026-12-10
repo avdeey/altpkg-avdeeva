@@ -1,0 +1,2 @@
+unlink("lab07/check/move-tests/unlink-injected.txt") = -1 EACCES (Отказано в доступе) (INJECTED)
++++ exited with 8 +++

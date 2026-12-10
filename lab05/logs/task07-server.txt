@@ -1,0 +1,3 @@
+gdbserver: /proc is not accessible.
+Process /tmp/lab05-progression created; pid = 14017
+Listening on port 23455

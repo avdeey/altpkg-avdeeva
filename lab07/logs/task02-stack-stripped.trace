@@ -1,0 +1,8 @@
+write(1, "stack-trace-demo\n", 17)      = 17
+ > /usr/lib64/libc.so.6(__write+0x10) [0x100450]
+ > /home/user/work/altpkg-avdeeva-lab07/lab07/sources/stack-demo-stripped-write() [0x1155]
+ > /home/user/work/altpkg-avdeeva-lab07/lab07/sources/stack-demo-stripped-write() [0x1161]
+ > /usr/lib64/libc.so.6(__libc_start_call_main+0x7b) [0x27c8b]
+ > /usr/lib64/libc.so.6(__libc_start_main@@GLIBC_2.34+0x84) [0x27d44]
+ > /home/user/work/altpkg-avdeeva-lab07/lab07/sources/stack-demo-stripped-write() [0x1070]
++++ exited with 0 +++

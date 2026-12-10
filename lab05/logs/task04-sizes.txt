@@ -1,0 +1,2 @@
+/tmp/avdeeva-lab05-o0 20280
+/tmp/avdeeva-lab05-stripped 14936

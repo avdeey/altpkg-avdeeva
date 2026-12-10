@@ -1,0 +1,17 @@
+PASS: corpus
+PASS: search_source
+PASS: replace_source
+PASS: spec
+PASS: gear_rules
+make: Entering directory '/home/user/work/altpkg-avdeeva-lab06/lab06/sources'
+PASS search comparisons (5 expressions)
+PASS replacement comparisons (10 cases)
+PASS missing group error
+PASS invalid regex error
+make: Leaving directory '/home/user/work/altpkg-avdeeva-lab06/lab06/sources'
+PASS: c_functional_tests
+PASS: sed_once
+PASS: sed_global
+PASS: sed_nested
+SKIP: hasher installation needs separate prepared chroot
+PASS=9 FAIL=0 SKIP=1

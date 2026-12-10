@@ -1,0 +1,5 @@
+    <12>   DW_AT_name        : (line_strp) (offset: 0x3a): ../sysdeps/x86/abi-note.c
+    <16>   DW_AT_comp_dir    : (line_strp) (offset: 0): /usr/src/RPM/BUILD/glibc-2.38.0.223.f053ff-alt1.p11.1/csu
+    <21>   DW_AT_name        : (strp) (offset: 0x158): unsigned char
+    <28>   DW_AT_name        : (strp) (offset: 0x18a): short unsigned int
+    <2f>   DW_AT_name        : (strp) (offset: 0x4a): unsigned int

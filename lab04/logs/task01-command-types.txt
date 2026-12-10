@@ -1,0 +1,13 @@
+ls — это псевдонимом для «ls --color=auto»
+ls является /usr/bin/ls
+ls является /bin/ls
+cd — это встроенная команда bash
+printf — это встроенная команда bash
+printf является /usr/bin/printf
+printf является /bin/printf
+git является /usr/bin/git
+git является /bin/git
+sort является /usr/bin/sort
+sort является /bin/sort
+mkdir является /usr/bin/mkdir
+mkdir является /bin/mkdir

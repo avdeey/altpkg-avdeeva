@@ -1,0 +1,13 @@
+write(1, "stack-trace-demo\n", 17)      = 17
+ > /usr/lib64/libc.so.6(__write+0x10) [0x100450]
+ > /usr/lib64/libc.so.6(_IO_file_write@@GLIBC_2.2.5+0x24) [0x82fd4]
+ > /usr/lib64/libc.so.6(new_do_write+0x53) [0x81303]
+ > /usr/lib64/libc.so.6(_IO_do_write@@GLIBC_2.2.5+0x18) [0x820c8]
+ > /usr/lib64/libc.so.6(_IO_flush_all+0xe5) [0x84d65]
+ > /usr/lib64/libc.so.6(_IO_cleanup+0x25) [0x85345]
+ > /usr/lib64/libc.so.6(__run_exit_handlers+0x24f) [0x3ffbf]
+ > /usr/lib64/libc.so.6(exit+0x1b) [0x3fffb]
+ > /usr/lib64/libc.so.6(__libc_start_call_main+0x82) [0x27c92]
+ > /usr/lib64/libc.so.6(__libc_start_main@@GLIBC_2.34+0x84) [0x27d44]
+ > /home/user/work/altpkg-avdeeva-lab07/lab07/sources/stack-demo-debug(_start+0x20) [0x1070]
++++ exited with 0 +++

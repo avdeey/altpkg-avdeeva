@@ -1,0 +1,8 @@
+Listening on 127.0.0.1:23455
+Client: 127.0.0.1
+stdin/stdout redirected
+Process /tmp/lab05-progression created; pid = 14337
+Remote debugging using stdio
+2
+5
+8

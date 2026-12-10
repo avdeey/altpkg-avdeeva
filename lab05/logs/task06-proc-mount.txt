@@ -1,0 +1,1 @@
+proc /proc proc rw,nosuid,nodev,noexec,relatime,gid=19,hidepid=invisible 0 0

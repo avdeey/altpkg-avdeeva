@@ -1,0 +1,4 @@
+  230 lab04/logs/task03-pid.sorted
+  230 lab04/logs/task03-ppid.sorted
+  230 lab04/logs/task03-joined.txt
+  690 итого

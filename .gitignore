@@ -16,6 +16,7 @@ BUILDROOT/
 
 # Исключение: журналы ЛР1 должны версионироваться
 !lab01/logs/*.log
+!lab06/logs/*.log
 /lab08/keyscan/autom4te.cache/
 /lab08/rhasher/autom4te.cache/
 /lab08/keyscan/aclocal.m4

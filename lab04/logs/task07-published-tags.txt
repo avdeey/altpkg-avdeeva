@@ -1,0 +1,2 @@
+1c6bae4614a0dc6953bd8684bd3e0f9e6411e8ea refs/tags/1.0-alt1
+92db8c0edaedcad5027c1c81f62a3d7877624425 refs/tags/1.1-alt2

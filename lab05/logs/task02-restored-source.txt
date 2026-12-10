@@ -1,0 +1,10 @@
+2	#include <limits.h>
+3	#include <stdio.h>
+4	#include <stdlib.h>
+5	
+6	int progress(int first, int last, int step)
+7	{
+8	    long long value = first;
+9	    unsigned long long index = 0;
+10	
+11	    for (; step > 0 ? value <= last : value >= last; value += step) {

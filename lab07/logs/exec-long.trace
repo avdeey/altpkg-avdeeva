@@ -1,0 +1,2 @@
+execve("/bin/echo", ["/bin/echo", "/a/long/safe/path"], 0x7ffcded4e708 /* 62 vars */) = 0
++++ exited with 0 +++

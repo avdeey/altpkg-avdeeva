@@ -1,0 +1,93 @@
+#!/bin/bash
+set -u
+umask 077
+
+config=${XDG_CONFIG_HOME:-$HOME/.config}/avdeeva-todo
+data=$config/tasks.txt
+mkdir -p -- "$config" || exit 1
+touch -- "$data" || exit 1
+
+add_task() {
+    local text=$1
+    if [[ -z $text || $text == *$'\n'* || $text == *$'\r'* ]]; then
+        printf 'Enter one nonempty task.\n' >&2
+        return 2
+    fi
+    printf '0|%s\n' "$text" >>"$data" || return 1
+    printf 'Added: %s\n' "$text"
+}
+
+list_group() {
+    local wanted=$1 status text id=0
+    while IFS='|' read -r status text; do
+        id=$((id + 1))
+        if [[ $status == "$wanted" ]]; then
+            printf '%d. %s\n' "$id" "$text"
+        fi
+    done <"$data"
+}
+
+list_tasks() {
+    printf 'Pending:\n'
+    list_group 0
+    printf 'Completed:\n'
+    list_group 1
+}
+
+complete_task() {
+    local id=$1
+    if [[ ! $id =~ ^[1-9][0-9]*$ || -z $(sed -n "${id}p" "$data") ]]; then
+        printf 'Unknown task number: %s\n' "$id" >&2
+        return 2
+    fi
+    sed -i "${id}s/^0|/1|/" "$data" || return 1
+    printf 'Completed: %s\n' "$id"
+}
+
+interactive() (
+    local temp choice status text id
+    local -a options
+    temp=$(mktemp) || return 1
+    trap 'rm -f -- "$temp"' EXIT
+    trap 'exit 130' INT
+    trap 'exit 143' TERM
+
+    while dialog --title 'Task list' --cancel-label Exit --menu 'Choose an action' 14 55 4 \
+        add 'Add a task' list 'Show tasks' done 'Mark a task completed' 2>"$temp"; do
+        choice=$(<"$temp")
+        case $choice in
+            add)
+                if dialog --inputbox 'Task text' 9 55 2>"$temp"; then
+                    add_task "$(<"$temp")" >/dev/null
+                fi
+                ;;
+            list)
+                dialog --title 'Task list' --msgbox "$(list_tasks)" 17 60
+                ;;
+            done)
+                options=()
+                id=0
+                while IFS='|' read -r status text; do
+                    id=$((id + 1))
+                    if [[ $status == 0 ]]; then
+                        options+=("$id" "$text")
+                    fi
+                done <"$data"
+                if (( ${#options[@]} == 0 )); then
+                    dialog --msgbox 'No pending tasks' 8 40
+                elif dialog --menu 'Choose a pending task' 15 60 6 "${options[@]}" 2>"$temp"; then
+                    complete_task "$(<"$temp")" >/dev/null
+                fi
+                ;;
+        esac
+    done
+    return 0
+)
+
+case ${1:-} in
+    '') [[ $# == 0 ]] && interactive ;;
+    add) [[ $# == 2 ]] && add_task "$2" ;;
+    list) [[ $# == 1 ]] && list_tasks ;;
+    done) [[ $# == 2 ]] && complete_task "$2" ;;
+    *) printf 'Usage: avdeeva-todo [add TEXT | list | done ID]\n' >&2; exit 2 ;;
+esac

@@ -1,0 +1,6 @@
+make: вход в каталог «/home/user/work/altpkg-avdeeva-lab05/lab05/sources»
+LC_ALL=C gdb -nx -q -batch -iex 'set debuginfod enabled off' -x ../gdb/conditional.gdb build/progression > build/conditional.log 2>&1
+LC_ALL=C gdb -nx -q -batch -iex 'set debuginfod enabled off' -x ../gdb/range.gdb build/progression > build/range.log 2>&1
+grep -h '^CHECK ' build/conditional.log build/range.log > build/gdb.actual
+diff -u ../check/gdb.expected build/gdb.actual
+make: выход из каталога «/home/user/work/altpkg-avdeeva-lab05/lab05/sources»
