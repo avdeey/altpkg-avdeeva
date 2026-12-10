@@ -1,0 +1,1 @@
+28410b0aff8d10c4d481f10e74a299bde628fffc72e5dd3273881361b4c062ab  inventory-lab09.spec
