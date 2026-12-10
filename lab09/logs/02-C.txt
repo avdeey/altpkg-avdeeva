@@ -1,0 +1,5 @@
+Welcome to the inventory.
+The old manifest is archived.
+Item count: 1
+Item count: 2
+Item count: 3

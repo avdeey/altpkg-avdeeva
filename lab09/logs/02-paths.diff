@@ -1,0 +1,15 @@
+--- logs/02-locale-a.paths	2026-12-10 19:11:29.153677314 +0300
++++ logs/02-locale-b.paths	2026-12-10 19:11:29.224677321 +0300
+@@ -1,6 +1,6 @@
+-openat(AT_FDCWD</home/user/work/altpkg-lab09/lab09>, "/home/user/work/altpkg-lab09/lab09/locale-a/ru_RU.UTF-8/LC_MESSAGES/inventory-lab09.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+-openat(AT_FDCWD</home/user/work/altpkg-lab09/lab09>, "/home/user/work/altpkg-lab09/lab09/locale-a/ru_RU.utf8/LC_MESSAGES/inventory-lab09.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+-openat(AT_FDCWD</home/user/work/altpkg-lab09/lab09>, "/home/user/work/altpkg-lab09/lab09/locale-a/ru_RU/LC_MESSAGES/inventory-lab09.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+-openat(AT_FDCWD</home/user/work/altpkg-lab09/lab09>, "/home/user/work/altpkg-lab09/lab09/locale-a/ru.UTF-8/LC_MESSAGES/inventory-lab09.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+-openat(AT_FDCWD</home/user/work/altpkg-lab09/lab09>, "/home/user/work/altpkg-lab09/lab09/locale-a/ru.utf8/LC_MESSAGES/inventory-lab09.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+-openat(AT_FDCWD</home/user/work/altpkg-lab09/lab09>, "/home/user/work/altpkg-lab09/lab09/locale-a/ru/LC_MESSAGES/inventory-lab09.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
++openat(AT_FDCWD</home/user/work/altpkg-lab09/lab09>, "/home/user/work/altpkg-lab09/lab09/locale-b/ru_RU.UTF-8/LC_MESSAGES/inventory-lab09.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
++openat(AT_FDCWD</home/user/work/altpkg-lab09/lab09>, "/home/user/work/altpkg-lab09/lab09/locale-b/ru_RU.utf8/LC_MESSAGES/inventory-lab09.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
++openat(AT_FDCWD</home/user/work/altpkg-lab09/lab09>, "/home/user/work/altpkg-lab09/lab09/locale-b/ru_RU/LC_MESSAGES/inventory-lab09.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
++openat(AT_FDCWD</home/user/work/altpkg-lab09/lab09>, "/home/user/work/altpkg-lab09/lab09/locale-b/ru.UTF-8/LC_MESSAGES/inventory-lab09.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
++openat(AT_FDCWD</home/user/work/altpkg-lab09/lab09>, "/home/user/work/altpkg-lab09/lab09/locale-b/ru.utf8/LC_MESSAGES/inventory-lab09.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
++openat(AT_FDCWD</home/user/work/altpkg-lab09/lab09>, "/home/user/work/altpkg-lab09/lab09/locale-b/ru/LC_MESSAGES/inventory-lab09.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
