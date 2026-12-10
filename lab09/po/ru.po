@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lab 09\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 19:38+0300\n"
+"POT-Creation-Date: 2026-12-10 19:58+0300\n"
 "PO-Revision-Date: 2026-12-10 19:31+0300\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -20,7 +20,7 @@ msgstr ""
 "%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
 #. TRANSLATORS: %lu is the number of items.
-#: src/main.c:12
+#: src/main.c:14
 #, c-format
 msgid "%lu item\n"
 msgid_plural "%lu items\n"
@@ -28,18 +28,23 @@ msgstr[0] "%lu товар\n"
 msgstr[1] "%lu товара\n"
 msgstr[2] "%lu товаров\n"
 
+#. TRANSLATORS: Announced by the optional inspection mode.
+#: src/main.c:25
+msgid "Inspection summary enabled."
+msgstr "Сводка проверки включена."
+
 #. TRANSLATORS: Greeting at the beginning of the inventory.
-#: src/main.c:22
+#: src/main.c:29
 msgid "Welcome to the revised inventory."
 msgstr "Добро пожаловать в обновлённый список товаров."
 
 #. TRANSLATORS: Status of the items.
-#: src/main.c:24
+#: src/main.c:31
 msgid "Items are ready for inspection."
 msgstr "Товары готовы к проверке."
 
 #. TRANSLATORS: %s is the invalid count supplied by the user.
-#: src/main.c:36
+#: src/main.c:43
 #, c-format
 msgid "Invalid count: %s\n"
 msgstr "Недопустимое количество: %s\n"

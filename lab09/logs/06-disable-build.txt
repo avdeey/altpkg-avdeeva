@@ -1,0 +1,15 @@
+make  all-recursive
+make[1]: Entering directory '/home/user/work/altpkg-lab09/lab09/build-disable'
+Making all in src
+make[2]: Entering directory '/home/user/work/altpkg-lab09/lab09/build-disable/src'
+gcc -DHAVE_CONFIG_H -I. -I../../src -I..  -DLOCALEDIR='"/home/user/work/altpkg-lab09/lab09/build-disable/translations"'   -g -O2 -MT main.o -MD -MP -MF .deps/main.Tpo -c -o main.o ../../src/main.c
+mv -f .deps/main.Tpo .deps/main.Po
+gcc  -g -O2   -o inventory-lab09 main.o  
+make[2]: Leaving directory '/home/user/work/altpkg-lab09/lab09/build-disable/src'
+Making all in po
+make[2]: Entering directory '/home/user/work/altpkg-lab09/lab09/build-disable/po'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/home/user/work/altpkg-lab09/lab09/build-disable/po'
+make[2]: Entering directory '/home/user/work/altpkg-lab09/lab09/build-disable'
+make[2]: Leaving directory '/home/user/work/altpkg-lab09/lab09/build-disable'
+make[1]: Leaving directory '/home/user/work/altpkg-lab09/lab09/build-disable'

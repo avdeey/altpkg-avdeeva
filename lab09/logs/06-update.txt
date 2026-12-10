@@ -1,0 +1,85 @@
+make: Entering directory '/home/user/work/altpkg-lab09/lab09/po'
+make inventory-lab09.pot-update
+make[1]: Entering directory '/home/user/work/altpkg-lab09/lab09/po'
+sed -e '/^#/d' remove-potcdate.sin > t-remove-potcdate.sed
+mv t-remove-potcdate.sed remove-potcdate.sed
+package_gnu=""; \
+test -n "$package_gnu" || { \
+  if { if (LC_ALL=C find --version) 2>/dev/null | grep GNU >/dev/null; then \
+         LC_ALL=C find -L .. -maxdepth 1 -type f -size -10000000c -exec grep -i 'GNU inventory-lab09' /dev/null '{}' ';' 2>/dev/null; \
+       else \
+         LC_ALL=C grep -i 'GNU inventory-lab09' ../* 2>/dev/null; \
+       fi; \
+     } | grep -v 'libtool:' >/dev/null; then \
+     package_gnu=yes; \
+   else \
+     package_gnu=no; \
+   fi; \
+}; \
+if test "$package_gnu" = "yes"; then \
+  package_prefix='GNU '; \
+else \
+  package_prefix=''; \
+fi; \
+if test -n '' || test '' = '@'PACKAGE_BUGREPORT'@'; then \
+  msgid_bugs_address=''; \
+else \
+  msgid_bugs_address=''; \
+fi; \
+case `/usr/bin/xgettext --version | sed 1q | sed -e 's,^[^0-9]*,,'` in \
+  '' | 0.[0-9] | 0.[0-9].* | 0.1[0-5] | 0.1[0-5].* | 0.16 | 0.16.[0-1]*) \
+    /usr/bin/xgettext --default-domain=inventory-lab09 --directory=.. \
+      --add-comments=TRANSLATORS: \
+      --files-from=./POTFILES.in \
+      --copyright-holder='Free Software Foundation, Inc.' \
+      --msgid-bugs-address="$msgid_bugs_address" \
+      --keyword=_ --keyword=ngettext:1,2 --add-comments=TRANSLATORS: --from-code=UTF-8  \
+    ;; \
+  *) \
+    /usr/bin/xgettext --default-domain=inventory-lab09 --directory=.. \
+      --add-comments=TRANSLATORS: \
+      --files-from=./POTFILES.in \
+      --copyright-holder='Free Software Foundation, Inc.' \
+      --package-name="${package_prefix}inventory-lab09" \
+      --package-version='1.0' \
+      --msgid-bugs-address="$msgid_bugs_address" \
+      --keyword=_ --keyword=ngettext:1,2 --add-comments=TRANSLATORS: --from-code=UTF-8  \
+    ;; \
+esac
+/usr/bin/xgettext: warning: The option --msgid-bugs-address was not specified.
+                            If you are using a 'Makevars' file, please specify
+                            the MSGID_BUGS_ADDRESS variable there; otherwise please
+                            specify an --msgid-bugs-address command line option.
+test ! -f inventory-lab09.po || { \
+  if test -f ./inventory-lab09.pot-header; then \
+    sed -e '1,/^#$/d' < inventory-lab09.po > inventory-lab09.1po && \
+    cat ./inventory-lab09.pot-header inventory-lab09.1po > inventory-lab09.po && \
+    rm -f inventory-lab09.1po \
+    || exit 1; \
+  fi; \
+  if test -f ./inventory-lab09.pot; then \
+    sed -f remove-potcdate.sed < ./inventory-lab09.pot > inventory-lab09.1po && \
+    sed -f remove-potcdate.sed < inventory-lab09.po > inventory-lab09.2po && \
+    if cmp inventory-lab09.1po inventory-lab09.2po >/dev/null 2>&1; then \
+      rm -f inventory-lab09.1po inventory-lab09.2po inventory-lab09.po; \
+    else \
+      rm -f inventory-lab09.1po inventory-lab09.2po ./inventory-lab09.pot && \
+      mv inventory-lab09.po ./inventory-lab09.pot; \
+    fi; \
+  else \
+    mv inventory-lab09.po ./inventory-lab09.pot; \
+  fi; \
+}
+make[1]: Leaving directory '/home/user/work/altpkg-lab09/lab09/po'
+test -z "ru.po-update" || make ru.po-update
+make[1]: Entering directory '/home/user/work/altpkg-lab09/lab09/po'
+ru:
+/usr/bin/msgmerge  --lang=ru --previous ru.po inventory-lab09.pot -o ru.new.po
+. done.
+make[1]: Leaving directory '/home/user/work/altpkg-lab09/lab09/po'
+make update-gmo
+make[1]: Entering directory '/home/user/work/altpkg-lab09/lab09/po'
+rm -f ru.gmo && /usr/bin/msgmerge --for-msgfmt -o ru.1po ru.po inventory-lab09.pot && /usr/bin/msgfmt -c --statistics --verbose -o ru.gmo ru.1po && rm -f ru.1po
+ru.1po: 4 translated messages.
+make[1]: Leaving directory '/home/user/work/altpkg-lab09/lab09/po'
+make: Leaving directory '/home/user/work/altpkg-lab09/lab09/po'

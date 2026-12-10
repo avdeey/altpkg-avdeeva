@@ -1,3 +1,5 @@
+#include "config.h"
+
 #include <errno.h>
 #include <stdlib.h>
 #include <libintl.h>
@@ -15,8 +17,13 @@ static void print_count(unsigned long count)
 int main(int argc, char **argv)
 {
     setlocale(LC_ALL, "");
-    bindtextdomain(TEXT_DOMAIN, LOCALE_DIR);
-    textdomain(TEXT_DOMAIN);
+    bindtextdomain(PACKAGE, LOCALEDIR);
+    textdomain(PACKAGE);
+
+#ifdef ENABLE_SUMMARY
+    /* TRANSLATORS: Announced by the optional inspection mode. */
+    puts(_("Inspection summary enabled."));
+#endif
 
     /* TRANSLATORS: Greeting at the beginning of the inventory. */
     puts(_("Welcome to the revised inventory."));

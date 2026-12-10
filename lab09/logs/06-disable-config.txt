@@ -1,0 +1,8 @@
+/* #undef ENABLE_SUMMARY */
+#define PACKAGE "inventory-lab09"
+#define PACKAGE_BUGREPORT ""
+#define PACKAGE_NAME "inventory-lab09"
+#define PACKAGE_STRING "inventory-lab09 1.0"
+#define PACKAGE_TARNAME "inventory-lab09"
+#define PACKAGE_URL ""
+#define PACKAGE_VERSION "1.0"

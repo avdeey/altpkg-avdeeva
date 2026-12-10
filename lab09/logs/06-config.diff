@@ -1,0 +1,8 @@
+--- logs/06-disable-config.txt	2026-12-10 20:03:54.999961884 +0300
++++ logs/06-enable-config.txt	2026-12-10 20:03:33.738959960 +0300
+@@ -1,4 +1,4 @@
+-/* #undef ENABLE_SUMMARY */
++#define ENABLE_SUMMARY 1
+ #define PACKAGE "inventory-lab09"
+ #define PACKAGE_BUGREPORT ""
+ #define PACKAGE_NAME "inventory-lab09"

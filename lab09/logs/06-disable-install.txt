@@ -1,0 +1,15 @@
+make: Entering directory '/home/user/work/altpkg-lab09/lab09/build-disable/po'
+installing ../../po/ru.gmo as /home/user/work/altpkg-lab09/lab09/build-disable/translations/ru/LC_MESSAGES/inventory-lab09.mo
+if test "inventory-lab09" = "gettext-tools"; then \
+  /usr/bin/mkdir -p /usr/local/share/gettext/po; \
+  for file in Makefile.in.in remove-potcdate.sin quot.sed boldquot.sed en@quot.header en@boldquot.header insert-header.sin Rules-quot   Makevars.template; do \
+    /usr/bin/ginstall -c -m 644 ../../po/$file \
+		    /usr/local/share/gettext/po/$file; \
+  done; \
+  for file in Makevars; do \
+    rm -f /usr/local/share/gettext/po/$file; \
+  done; \
+else \
+  : ; \
+fi
+make: Leaving directory '/home/user/work/altpkg-lab09/lab09/build-disable/po'
