@@ -1,0 +1,15 @@
+PASS   1: required locale packages and three locales
+PASS   1: collation differs under C and Russian locales
+PASS   1: date and decimal formatting follow locale
+PASS   1: non-internationalized output is identical in three locales
+PASS   2: both gettext paths are traced and missing MO files return ENOENT
+PASS   3: POT, msginit, complete Russian PO and runtime translation
+PASS   4: fuzzy, untranslated, obsolete, fallback, repair and make chain
+PASS   5: three Russian forms and two English forms match 19-value oracles
+PASS   6: Autotools gettext build and both summary configurations
+FAIL   8: final Russian catalog is complete, non-fuzzy and active
+3 translated messages, 1 fuzzy translation.
+Hasher and RPM checks
+PASS   7: enabled RPM installed in Hasher; MO ownership and three locales verified
+PASS   7: disabled RPM installed in Hasher; MO ownership and three locales verified
+SUMMARY PASS=11 FAIL=1 SKIP=0
