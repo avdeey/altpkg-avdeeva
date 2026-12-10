@@ -1,0 +1,24 @@
+mkdir: создан каталог '/tmp/.private/user/gear.Ew7q7xwb/out'
+gear: Extracted archive: keyscan-1.0.tar
+gear: Extracted specfile: keyscan.spec
+gear: Executing: gear-command-hasher hsh --workdir=/home/user/.tmp/.private/lab08
+gear-command-tar: Created output tarball: /tmp/.private/user/gear.Ew7q7xwb/work/pkg.tar
+gear-command-hasher: Executing: hsh --workdir=/home/user/.tmp/.private/lab08 /tmp/.private/user/gear.Ew7q7xwb/work/pkg.tar
+<86>Dec 10 11:21:57 userdel[23822]: delete user 'rooter'
+<86>Dec 10 11:21:57 groupadd[23829]: group added to /etc/group: name=rooter, GID=1003
+<86>Dec 10 11:21:57 groupadd[23829]: group added to /etc/gshadow: name=rooter
+<86>Dec 10 11:21:57 groupadd[23829]: new group: name=rooter, GID=1003
+<86>Dec 10 11:21:57 useradd[23835]: new user: name=rooter, UID=1003, GID=1003, home=/root, shell=/bin/bash, from=none
+<86>Dec 10 11:21:57 userdel[23845]: delete user 'builder'
+<86>Dec 10 11:21:57 userdel[23845]: removed group 'builder' owned by 'builder'
+<86>Dec 10 11:21:57 groupadd[23852]: group added to /etc/group: name=builder, GID=1004
+<86>Dec 10 11:21:57 groupadd[23852]: group added to /etc/gshadow: name=builder
+<86>Dec 10 11:21:57 groupadd[23852]: new group: name=builder, GID=1004
+<86>Dec 10 11:21:57 useradd[23858]: new user: name=builder, UID=1004, GID=1004, home=/usr/src, shell=/bin/bash, from=none
+<13>Dec 10 11:22:06 rpmi: libncurses6-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 10 11:22:06 rpmi: libtinfo-devel-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 10 11:22:06 rpmi: libncurses-devel-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+error: No source number 0
+Building target platforms: x86_64
+Building for target x86_64
+hsh-rebuild: pkg.tar: failed to create src.rpm file
