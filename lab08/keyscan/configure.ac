@@ -1,0 +1,15 @@
+AC_PREREQ([2.69])
+AC_INIT([keyscan],[1.0],[student@example.invalid])
+AC_CONFIG_SRCDIR([keyscan.c])
+AC_CONFIG_HEADERS([config.h])
+AM_INIT_AUTOMAKE([foreign])
+AC_PROG_CC
+AC_CHECK_LIB([ncurses],[initscr],[],[AC_MSG_ERROR([ncurses library is required])])
+AC_CHECK_LIB([notreal],[fake_function])
+AC_CHECK_HEADERS([stdio.h unistd.h ncurses.h])
+AC_CHECK_HEADER([ncurses.h],[],[AC_MSG_ERROR([ncurses.h is required])])
+AC_ARG_ENABLE([keypad],AS_HELP_STRING([--disable-keypad],[disable function key recognition]),[],[enable_keypad=yes])
+AS_IF([test "x$enable_keypad" = xyes],[AC_DEFINE([KEYSCAN_FUNCTION_KEYS],[1],[Enable function key recognition])],[AC_DEFINE([KEYSCAN_FUNCTION_KEYS],[0],[Disable function key recognition])])
+AC_ARG_WITH([margin],AS_HELP_STRING([--with-margin=NUM],[set window margin]),[AC_DEFINE_UNQUOTED([KEYSCAN_MARGIN],[$withval],[Window margin])],[AC_DEFINE([KEYSCAN_MARGIN],[4],[Window margin])])
+AC_CONFIG_FILES([Makefile])
+AC_OUTPUT

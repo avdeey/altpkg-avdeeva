@@ -1,0 +1,28 @@
+ld: /tmp/.private/user/ccqLTO8d.o: warning: relocation against `stdscr' in read-only section `.text'
+ld: /tmp/.private/user/ccqLTO8d.o: in function `write_line':
+lab02-avdeeva-Show.c:(.text+0x6f): undefined reference to `waddch'
+ld: lab02-avdeeva-Show.c:(.text+0xda): undefined reference to `waddch'
+ld: lab02-avdeeva-Show.c:(.text+0x109): undefined reference to `waddch'
+ld: lab02-avdeeva-Show.c:(.text+0x138): undefined reference to `waddnstr'
+ld: /tmp/.private/user/ccqLTO8d.o: in function `show_file':
+lab02-avdeeva-Show.c:(.text+0x1a3): undefined reference to `initscr'
+ld: lab02-avdeeva-Show.c:(.text+0x1b7): undefined reference to `noecho'
+ld: lab02-avdeeva-Show.c:(.text+0x1bc): undefined reference to `cbreak'
+ld: lab02-avdeeva-Show.c:(.text+0x1c3): undefined reference to `stdscr'
+ld: lab02-avdeeva-Show.c:(.text+0x1cb): undefined reference to `getmaxy'
+ld: lab02-avdeeva-Show.c:(.text+0x1d5): undefined reference to `stdscr'
+ld: lab02-avdeeva-Show.c:(.text+0x1dd): undefined reference to `getmaxx'
+ld: lab02-avdeeva-Show.c:(.text+0x200): undefined reference to `newwin'
+ld: lab02-avdeeva-Show.c:(.text+0x217): undefined reference to `endwin'
+ld: lab02-avdeeva-Show.c:(.text+0x255): undefined reference to `keypad'
+ld: lab02-avdeeva-Show.c:(.text+0x25c): undefined reference to `stdscr'
+ld: lab02-avdeeva-Show.c:(.text+0x275): undefined reference to `stdscr'
+ld: lab02-avdeeva-Show.c:(.text+0x27d): undefined reference to `wrefresh'
+ld: lab02-avdeeva-Show.c:(.text+0x29d): undefined reference to `werase'
+ld: lab02-avdeeva-Show.c:(.text+0x2c0): undefined reference to `wmove'
+ld: lab02-avdeeva-Show.c:(.text+0x318): undefined reference to `wrefresh'
+ld: lab02-avdeeva-Show.c:(.text+0x324): undefined reference to `wgetch'
+ld: lab02-avdeeva-Show.c:(.text+0x35f): undefined reference to `delwin'
+ld: lab02-avdeeva-Show.c:(.text+0x364): undefined reference to `endwin'
+ld: warning: creating DT_TEXTREL in a PIE
+collect2: error: ld returned 1 exit status

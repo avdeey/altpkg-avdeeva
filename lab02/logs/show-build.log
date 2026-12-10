@@ -1,0 +1,93 @@
+<86>Nov 12 23:31:38 userdel[22037]: delete user 'rooter'
+<86>Nov 12 23:31:38 groupadd[22044]: group added to /etc/group: name=rooter, GID=1001
+<86>Nov 12 23:31:38 groupadd[22044]: group added to /etc/gshadow: name=rooter
+<86>Nov 12 23:31:38 groupadd[22044]: new group: name=rooter, GID=1001
+<86>Nov 12 23:31:38 useradd[22050]: new user: name=rooter, UID=1001, GID=1001, home=/root, shell=/bin/bash, from=none
+<86>Nov 12 23:31:38 userdel[22060]: delete user 'builder'
+<86>Nov 12 23:31:38 userdel[22060]: removed group 'builder' owned by 'builder'
+<86>Nov 12 23:31:38 userdel[22060]: removed shadow group 'builder' owned by 'builder'
+<86>Nov 12 23:31:38 groupadd[22067]: group added to /etc/group: name=builder, GID=1002
+<86>Nov 12 23:31:38 groupadd[22067]: group added to /etc/gshadow: name=builder
+<86>Nov 12 23:31:38 groupadd[22067]: new group: name=builder, GID=1002
+<86>Nov 12 23:31:38 useradd[22073]: new user: name=builder, UID=1002, GID=1002, home=/usr/src, shell=/bin/bash, from=none
+warning: user user does not exist - using root
+warning: group user does not exist - using root
+warning: user user does not exist - using root
+warning: group user does not exist - using root
+<13>Nov 12 23:31:50 rpmi: libncurses6-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Nov 12 23:31:50 rpmi: libtinfo-devel-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Nov 12 23:31:50 rpmi: libncurses-devel-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+Building target platforms: x86_64
+Building for target x86_64
+Wrote: /usr/src/in/nosrpm/altpkg-avdeeva-show-1.0-alt1.nosrc.rpm (w1.gzdio)
+Installing altpkg-avdeeva-show-1.0-alt1.src.rpm
+Building target platforms: x86_64
+Building for target x86_64
+Executing(%prep): /bin/sh -e /usr/src/tmp/rpmb-tmp.WZb2lK
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ rm -rf altpkg-avdeeva-show-1.0
++ echo 'Source #0 (altpkg-avdeeva-show-1.0.tar.gz):'
+Source #0 (altpkg-avdeeva-show-1.0.tar.gz):
++ /usr/bin/gzip -dc /usr/src/RPM/SOURCES/altpkg-avdeeva-show-1.0.tar.gz
++ /bin/tar -xf -
++ cd altpkg-avdeeva-show-1.0
++ /bin/chmod -c -Rf u+rwX,go-w .
++ exit 0
+Executing(%build): /bin/sh -e /usr/src/tmp/rpmb-tmp.ZVdPwM
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd altpkg-avdeeva-show-1.0
++ make -j2 'CFLAGS=-pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto -g'
+make: Entering directory '/usr/src/RPM/BUILD/altpkg-avdeeva-show-1.0'
+gcc  -pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto -g -c -o Show.o Show.c
+make: Leaving directory '/usr/src/RPM/BUILD/altpkg-avdeeva-show-1.0'
+make: Entering directory '/usr/src/RPM/BUILD/altpkg-avdeeva-show-1.0'
+gcc  -o Show Show.o -lncurses
+make: Leaving directory '/usr/src/RPM/BUILD/altpkg-avdeeva-show-1.0'
++ exit 0
+Executing(%install): /bin/sh -e /usr/src/tmp/rpmb-tmp.f9r2Vm
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ /bin/chmod -Rf u+rwX -- /usr/src/tmp/altpkg-avdeeva-show-buildroot
++ :
++ /bin/rm -rf -- /usr/src/tmp/altpkg-avdeeva-show-buildroot
++ PATH=/usr/libexec/rpm-build:/usr/src/bin:/usr/bin:/bin:/usr/local/bin:/usr/games
++ cd altpkg-avdeeva-show-1.0
++ install -Dm755 Show /usr/src/tmp/altpkg-avdeeva-show-buildroot/usr/bin/Show
++ /usr/lib/rpm/brp-alt
+Cleaning files in /usr/src/tmp/altpkg-avdeeva-show-buildroot (auto)
+Verifying and fixing files in /usr/src/tmp/altpkg-avdeeva-show-buildroot (binconfig,pkgconfig,libtool,desktop,gnuconfig)
+Checking contents of files in /usr/src/tmp/altpkg-avdeeva-show-buildroot/ (default)
+Compressing files in /usr/src/tmp/altpkg-avdeeva-show-buildroot (auto)
+Verifying ELF objects in /usr/src/tmp/altpkg-avdeeva-show-buildroot (arch=normal,fhs=normal,lfs=relaxed,lint=relaxed,rpath=normal,stack=normal,textrel=normal,unresolved=normal)
+Splitting links to aliased files under /{,s}bin in /usr/src/tmp/altpkg-avdeeva-show-buildroot
+Processing files: altpkg-avdeeva-show-1.0-alt1
+Finding Provides (using /usr/lib/rpm/find-provides)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.uH8dO5
+find-provides: running scripts (debuginfo,lib,pam,perl,pkgconfig,python,python3,shell,sysusers)
+Finding Requires (using /usr/lib/rpm/find-requires)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.FKUd02
+find-requires: running scripts (cpp,debuginfo,files,lib,pam,perl,pkgconfig,pkgconfiglib,python,python3,rpmlib,shebang,shell,static,symlinks,systemd-services)
+Requires: /lib64/ld-linux-x86-64.so.2, libc.so.6(GLIBC_2.2.5)(64bit), libc.so.6(GLIBC_2.3.4)(64bit), libc.so.6(GLIBC_2.34)(64bit), libc.so.6(GLIBC_2.4)(64bit), libncurses.so.6()(64bit) >= set:mi6NHG6g0s3RqjjBDzrrKLVfGium88Hn3jmtGl1, libtinfo.so.6()(64bit) >= set:mkZ5lbO2OTf9, rtld(GNU_HASH)
+Requires(rpmlib): rpmlib(SetVersions)
+Finding debuginfo files (using /usr/lib/rpm/find-debuginfo-files)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.G2hwCf
+Creating altpkg-avdeeva-show-debuginfo package
+Processing files: altpkg-avdeeva-show-debuginfo-1.0-alt1
+Finding Provides (using /usr/lib/rpm/find-provides)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.cDb8L4
+find-provides: running scripts (debuginfo)
+Finding Requires (using /usr/lib/rpm/find-requires)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.i42uvG
+find-requires: running scripts (debuginfo)
+Requires: altpkg-avdeeva-show = 1.0-alt1, /usr/lib/debug/lib64/ld-linux-x86-64.so.2.debug, debug64(libc.so.6), debug64(libncurses.so.6), debug64(libtinfo.so.6)
+Wrote: /usr/src/RPM/SRPMS/altpkg-avdeeva-show-1.0-alt1.src.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/x86_64/altpkg-avdeeva-show-1.0-alt1.x86_64.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/x86_64/altpkg-avdeeva-show-debuginfo-1.0-alt1.x86_64.rpm (w2.lzdio)
+1.57user 1.13system 0:06.76elapsed 40%CPU (0avgtext+0avgdata 26108maxresident)k
+0inputs+1248outputs (0major+160160minor)pagefaults 0swaps

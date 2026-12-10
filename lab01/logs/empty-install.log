@@ -1,0 +1,6 @@
+[root@localhost .in]# rpm -q altpkg-avdeeva-empty
+altpkg-avdeeva-empty-1.0-1.noarch
+[root@localhost .in]# which altpkg-avdeeva-empty
+which: no altpkg-avdeeva-empty in (/root/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/sbin:/usr/local/bin:/usr/games)
+[root@localhost .in]# echo "rc=$?"
+rc=1

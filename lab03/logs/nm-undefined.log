@@ -1,0 +1,13 @@
+
+lab03/sources/main.o:
+                 U print_help
+                 U print_line
+                 U puts
+
+lab03/sources/output.o:
+                 U fprintf
+                 U line_count
+                 U printf
+                 U stderr
+
+lab03/sources/counter.o:

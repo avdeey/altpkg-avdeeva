@@ -1,0 +1,4 @@
+libncurses-devel provides headers and linker inputs at build time.
+libncurses6 provides the ABI 6 shared library at run time.
+ALT names the development package with -devel and the runtime package with the ABI number.
+RPM detected shared library requirements from the ELF executable.

@@ -1,0 +1,6 @@
+gcc-13-alt1.x86_64
+make-4.4.0-alt2.x86_64
+binutils-2.41-alt1.x86_64
+glibc-devel-static-2.38.0.223.f053ff-alt1.p11.1.x86_64
+hasher-1.7.7-alt1.noarch
+rpm-build-4.0.4.212-alt1.x86_64

@@ -1,0 +1,208 @@
+mkdir: создан каталог '/tmp/.private/user/gear.fvPG5t2L/out'
+gear: Extracted archive: keyscan-1.0.tar
+gear: Extracted specfile: keyscan.spec
+gear: Executing: gear-command-hasher hsh --workdir=/home/user/.tmp/.private/lab08 --rpmbuild-args=--disable=keypad
+gear-command-tar: Created output tarball: /tmp/.private/user/gear.fvPG5t2L/work/pkg.tar
+gear-command-hasher: Executing: hsh --workdir=/home/user/.tmp/.private/lab08 --rpmbuild-args=--disable=keypad /tmp/.private/user/gear.fvPG5t2L/work/pkg.tar
+<86>Dec 10 12:35:17 userdel[52282]: delete user 'rooter'
+<86>Dec 10 12:35:17 userdel[52282]: removed shadow group 'rooter' owned by 'rooter'
+<86>Dec 10 12:35:17 groupadd[52289]: group added to /etc/group: name=rooter, GID=1003
+<86>Dec 10 12:35:17 groupadd[52289]: group added to /etc/gshadow: name=rooter
+<86>Dec 10 12:35:17 groupadd[52289]: new group: name=rooter, GID=1003
+<86>Dec 10 12:35:17 useradd[52295]: new user: name=rooter, UID=1003, GID=1003, home=/root, shell=/bin/bash, from=none
+<86>Dec 10 12:35:17 userdel[52305]: delete user 'builder'
+<86>Dec 10 12:35:17 userdel[52305]: removed group 'builder' owned by 'builder'
+<86>Dec 10 12:35:17 groupadd[52312]: group added to /etc/group: name=builder, GID=1004
+<86>Dec 10 12:35:17 groupadd[52312]: group added to /etc/gshadow: name=builder
+<86>Dec 10 12:35:17 groupadd[52312]: new group: name=builder, GID=1004
+<86>Dec 10 12:35:17 useradd[52318]: new user: name=builder, UID=1004, GID=1004, home=/usr/src, shell=/bin/bash, from=none
+<13>Dec 10 12:35:25 rpmi: libncurses6-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 10 12:35:25 rpmi: libtinfo-devel-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 10 12:35:25 rpmi: libncurses-devel-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+Building target platforms: x86_64
+Building for target x86_64
+Wrote: /usr/src/in/srpm/keyscan-1.0-alt1.src.rpm (w1.gzdio)
+Installing keyscan-1.0-alt1.src.rpm
+Building target platforms: x86_64
+Building for target x86_64
+Executing(%prep): /bin/sh -e /usr/src/tmp/rpmb-tmp.ncUErg
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ rm -rf keyscan-1.0
++ echo 'Source #0 (keyscan-1.0.tar):'
+Source #0 (keyscan-1.0.tar):
++ /bin/tar -xf /usr/src/RPM/SOURCES/keyscan-1.0.tar
++ cd keyscan-1.0
++ /bin/chmod -c -Rf u+rwX,go-w .
++ exit 0
+Executing(%build): /bin/sh -e /usr/src/tmp/rpmb-tmp.uEO8o6
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd keyscan-1.0
++ autoreconf -fisv
+autoreconf-default: export WARNINGS=
+autoreconf-default: Entering directory '.'
+autoreconf-default: configure.ac: not using Gettext
+autoreconf-default: running: aclocal --force 
+autoreconf-default: configure.ac: tracing
+autoreconf-default: configure.ac: not using Libtool
+autoreconf-default: configure.ac: not using Intltool
+autoreconf-default: configure.ac: not using Gtkdoc
+autoreconf-default: running: /usr/bin/autoconf-2.71 --force
+autoreconf-default: running: /usr/bin/autoheader-2.71 --force
+autoreconf-default: running: automake --add-missing --force-missing
+configure.ac:6: installing './compile'
+configure.ac:5: installing './install-sh'
+configure.ac:5: installing './missing'
+Makefile.am: installing './depcomp'
+parallel-tests: installing './test-driver'
+autoreconf-default: Leaving directory '.'
++ CFLAGS='-pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto'
++ export CFLAGS
++ CXXFLAGS='-pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto'
++ export CXXFLAGS
++ FFLAGS='-pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto'
++ export FFLAGS
++ FCFLAGS='-pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto'
++ export FCFLAGS
++ '[' -n '' ']'
+++ printf %s '-pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto'
+++ sed -r 's/(^|[[:space:]]+)-[^m][^[:space:]]*//g'
++ ASFLAGS=
++ export ASFLAGS
++ export lt_cv_deplibs_check_method=pass_all
++ lt_cv_deplibs_check_method=pass_all
++ readlink -e -- ./configure
++ xargs -ri dirname -- '{}'
++ xargs -ri find '{}' -type f '(' -name config.sub -or -name config.guess ')' -printf '%h/\n'
++ sort -u
++ xargs -rn1 install -pm755 -- /usr/share/gnu-config/config.sub /usr/share/gnu-config/config.guess
++ configure_runstatedir_flags=
++ grep -qF runstatedir=DIR ./configure
++ configure_runstatedir_flags=--runstatedir=/var/run
++ ./configure --build=x86_64-alt-linux --host=x86_64-alt-linux --prefix=/usr --exec-prefix=/usr --bindir=/usr/bin --sbindir=/usr/sbin --sysconfdir=/etc --datadir=/usr/share --includedir=/usr/include --libdir=/usr/lib64 --libexecdir=/usr/lib --localstatedir=/var/lib --sharedstatedir=/var/lib --mandir=/usr/share/man --infodir=/usr/share/info --disable-dependency-tracking --disable-silent-rules --runstatedir=/var/run --without-included-gettext --disable-keypad
+configure: WARNING: unrecognized options: --without-included-gettext
+checking for a BSD-compatible install... /usr/bin/ginstall -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking for x86_64-alt-linux-gcc... x86_64-alt-linux-gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether x86_64-alt-linux-gcc accepts -g... yes
+checking for x86_64-alt-linux-gcc option to enable C11 features... none needed
+checking whether x86_64-alt-linux-gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of x86_64-alt-linux-gcc... none
+checking for initscr in -lncurses... yes
+checking for fake_function in -lnotreal... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for stdio.h... (cached) yes
+checking for unistd.h... (cached) yes
+checking for ncurses.h... yes
+checking for ncurses.h... (cached) yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating config.h
+config.status: executing depfiles commands
+configure: WARNING: unrecognized options: --without-included-gettext
++ make -j2
+make  all-am
+make[1]: Entering directory '/usr/src/RPM/BUILD/keyscan-1.0'
+x86_64-alt-linux-gcc -DHAVE_CONFIG_H -I.     -pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto -c -o keyscan.o keyscan.c
+make[1]: Leaving directory '/usr/src/RPM/BUILD/keyscan-1.0'
+make[1]: Entering directory '/usr/src/RPM/BUILD/keyscan-1.0'
+x86_64-alt-linux-gcc  -pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto   -o keyscan keyscan.o  -lncurses 
+make[1]: Leaving directory '/usr/src/RPM/BUILD/keyscan-1.0'
++ exit 0
+Executing(%install): /bin/sh -e /usr/src/tmp/rpmb-tmp.gVIG9W
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ /bin/chmod -Rf u+rwX -- /usr/src/tmp/keyscan-buildroot
++ :
++ /bin/rm -rf -- /usr/src/tmp/keyscan-buildroot
++ PATH=/usr/libexec/rpm-build:/usr/src/bin:/usr/bin:/bin:/usr/local/bin:/usr/games
++ cd keyscan-1.0
++ make 'INSTALL=/usr/libexec/rpm-build/install -p' install DESTDIR=/usr/src/tmp/keyscan-buildroot
+make: Entering directory '/usr/src/RPM/BUILD/keyscan-1.0'
+make[1]: Entering directory '/usr/src/RPM/BUILD/keyscan-1.0'
+ /usr/bin/mkdir -p '/usr/src/tmp/keyscan-buildroot/usr/bin'
+  /usr/libexec/rpm-build/install -p keyscan '/usr/src/tmp/keyscan-buildroot/usr/bin'
+make[1]: Nothing to be done for 'install-data-am'.
+make[1]: Leaving directory '/usr/src/RPM/BUILD/keyscan-1.0'
+make: Leaving directory '/usr/src/RPM/BUILD/keyscan-1.0'
++ /usr/lib/rpm/brp-alt
+Cleaning files in /usr/src/tmp/keyscan-buildroot (auto)
+Verifying and fixing files in /usr/src/tmp/keyscan-buildroot (binconfig,pkgconfig,libtool,desktop,gnuconfig)
+Checking contents of files in /usr/src/tmp/keyscan-buildroot/ (default)
+Compressing files in /usr/src/tmp/keyscan-buildroot (auto)
+Verifying ELF objects in /usr/src/tmp/keyscan-buildroot (arch=normal,fhs=normal,lfs=relaxed,lint=relaxed,rpath=normal,stack=normal,textrel=normal,unresolved=normal)
+Splitting links to aliased files under /{,s}bin in /usr/src/tmp/keyscan-buildroot
+Executing(%check): /bin/sh -e /usr/src/tmp/rpmb-tmp.E9dVr6
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd keyscan-1.0
++ make -j2 check
+make  check-TESTS
+make[2]: Entering directory '/usr/src/RPM/BUILD/keyscan-1.0'
+PASS: test-no-tty.sh
+make[2]: Leaving directory '/usr/src/RPM/BUILD/keyscan-1.0'
+make[2]: Entering directory '/usr/src/RPM/BUILD/keyscan-1.0'
+============================================================================
+Testsuite summary for keyscan 1.0
+============================================================================
+# TOTAL: 1
+# PASS:  1
+# SKIP:  0
+# XFAIL: 0
+# FAIL:  0
+# XPASS: 0
+# ERROR: 0
+============================================================================
+make[2]: Leaving directory '/usr/src/RPM/BUILD/keyscan-1.0'
++ exit 0
+Processing files: keyscan-1.0-alt1
+Finding Provides (using /usr/lib/rpm/find-provides)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.E5aGqO
+find-provides: running scripts (debuginfo,lib,pam,perl,pkgconfig,python,python3,shell,sysusers)
+Finding Requires (using /usr/lib/rpm/find-requires)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.3Fgz6F
+find-requires: running scripts (cpp,debuginfo,files,lib,pam,perl,pkgconfig,pkgconfiglib,python,python3,rpmlib,shebang,shell,static,symlinks,systemd-services)
+Requires: /lib64/ld-linux-x86-64.so.2, libc.so.6(GLIBC_2.2.5)(64bit), libc.so.6(GLIBC_2.34)(64bit), libncurses.so.6()(64bit) >= set:miKbc1MdkHdlH6WxBaVpxwIudsjS585, libtinfo.so.6()(64bit) >= set:mknelKXwZdf9, rtld(GNU_HASH)
+Requires(rpmlib): rpmlib(SetVersions)
+Finding debuginfo files (using /usr/lib/rpm/find-debuginfo-files)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.WtBT5C
+Creating keyscan-debuginfo package
+Processing files: keyscan-debuginfo-1.0-alt1
+Finding Provides (using /usr/lib/rpm/find-provides)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.kC8K4J
+find-provides: running scripts (debuginfo)
+Finding Requires (using /usr/lib/rpm/find-requires)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.6fehwA
+find-requires: running scripts (debuginfo)
+Requires: keyscan = 1.0-alt1, /usr/lib/debug/lib64/ld-linux-x86-64.so.2.debug, debug64(libc.so.6), debug64(libncurses.so.6), debug64(libtinfo.so.6)
+Wrote: /usr/src/RPM/SRPMS/keyscan-1.0-alt1.src.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/x86_64/keyscan-1.0-alt1.x86_64.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/x86_64/keyscan-debuginfo-1.0-alt1.x86_64.rpm (w2.lzdio)
+2.67user 1.10system 0:09.42elapsed 40%CPU (0avgtext+0avgdata 24380maxresident)k
+0inputs+5856outputs (0major+383859minor)pagefaults 0swaps

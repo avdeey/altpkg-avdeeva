@@ -1,0 +1,45 @@
+Executing(%prep): /bin/sh -e /usr/src/tmp/rpm-tmp.XDreHC
++ umask 022
++ cd /usr/src/RPM/BUILD
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Executing(%build): /bin/sh -e /usr/src/tmp/rpm-tmp.nyPktR
++ umask 022
++ cd /usr/src/RPM/BUILD
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Executing(%install): /bin/sh -e /usr/src/tmp/rpm-tmp.B29fTc
++ umask 022
++ cd /usr/src/RPM/BUILD
++ /bin/rm -rf /usr/src/tmp/altpkg-avdeeva-hello-buildroot
++ /bin/mkdir -p /usr/src/tmp
++ /bin/mkdir /usr/src/tmp/altpkg-avdeeva-hello-buildroot
++ install -D -m 0755 /usr/src/RPM/SOURCES/altpkg-avdeeva-hello-1.0.sh /usr/src/tmp/altpkg-avdeeva-hello-buildroot/usr/bin/altpkg-avdeeva-hello
++ /usr/lib/eepm-rpm/brp-compress /usr
++ /usr/lib/eepm-rpm/brp-elfperms
++ /usr/lib/eepm-rpm/brp-strip /usr/bin/strip
++ /usr/lib/eepm-rpm/brp-strip-static-archive /usr/bin/strip
++ /usr/lib/eepm-rpm/brp-strip-comment-note /usr/bin/strip /usr/bin/objdump
++ /usr/lib/eepm-rpm/brp-remove-la-files
+Processing files: altpkg-avdeeva-hello-1.0-1.noarch
+Provides: altpkg-avdeeva-hello = 1.0-1
+Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+Requires: /bin/sh
+Checking for unpackaged file(s): /usr/lib/eepm-rpm/check-files /usr/src/tmp/altpkg-avdeeva-hello-buildroot
+Wrote: /usr/src/RPM/SRPMS/altpkg-avdeeva-hello-1.0-1.src.rpm
+Wrote: /usr/src/RPM/RPMS/noarch/altpkg-avdeeva-hello-1.0-1.noarch.rpm
+Executing(%clean): /bin/sh -e /usr/src/tmp/rpm-tmp.ZJb7u4
++ umask 022
++ cd /usr/src/RPM/BUILD
++ /bin/rm -rf /usr/src/tmp/altpkg-avdeeva-hello-buildroot
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Executing(rmbuild): /bin/sh -e /usr/src/tmp/rpm-tmp.265FPE
++ umask 022
++ cd /usr/src/RPM/BUILD
++ RPM_EC=0
+++ jobs -p
++ exit 0
