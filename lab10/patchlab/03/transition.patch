@@ -1,0 +1,12 @@
+diff -u work.txt work.txt
+--- work.txt
++++ work.txt
+@@ -5,7 +5,7 @@
+ line 05: default
+ line 06: default
+ line 07: default
+-line 08: TEMP_VALUE
++line 08: alternate
+ line 09: default
+ line 10: default
+ line 11: default

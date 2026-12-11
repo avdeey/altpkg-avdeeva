@@ -1,0 +1,88 @@
+BASH_N_RC=0
+SHELLCHECK_RC=0
+PASS 1: four diff formats
+PASS 1: exactly two hunks
+patching file work.txt
+patching file work.txt
+PASS 1: forward and reverse patch
+PASS 2: exact application
+PASS 2: fuzz and offset
+Hmm...  Looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- work.txt
+|+++ work.txt
+--------------------------
+patching file work.txt
+Using Plan A...
+Hunk #1 FAILED at 5.
+1 out of 1 hunk FAILED -- saving rejects to file work.txt.rej
+Hmm...  The next patch looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- work.txt
+|+++ work.txt
+--------------------------
+patching file work.txt
+Using Plan A...
+Hunk #1 succeeded at 17.
+done
+PASS 2: rejection and repair
+checking file work.txt
+checking file work.txt
+patching file work.txt
+patching file work.txt
+PASS 2: dry run and backup
+patching file work.txt
+patching file work.txt
+patching file work.txt
+patching file work.txt
+PASS 3: combinediff and cancelled change
+patching file work.txt
+PASS 3: interdiff
+patching file work.txt
+Hunk #1 FAILED at 90.
+1 out of 2 hunks FAILED -- saving rejects to file work.txt.rej
+patching file work.txt
+PASS 3: reject and rediff
+patching file work.txt
+PASS 3: lsdiff and filterdiff
+error: patch failed: work.txt:5
+error: work.txt: patch does not apply
+PASS 4: Git patch and strict context
+Applying: Enable setting 08 and document the format
+Applying: Set strict policy for setting 12
+Applying: Document settings persistence
+PASS 4: format-patch and am metadata
+can't find file to patch at input line 5
+Perhaps you used the wrong -p or --strip option?
+The text leading up to this was:
+--------------------------
+|diff --git a/Makefile b/Makefile
+|index bbfc21f..316d078 100644
+|--- a/Makefile
+|+++ b/Makefile
+--------------------------
+No file to patch.  Skipping patch.
+1 out of 1 hunk ignored
+can't find file to patch at input line 17
+Perhaps you used the wrong -p or --strip option?
+The text leading up to this was:
+--------------------------
+|diff --git a/main.c b/main.c
+|index fc4ef0e..cf903cc 100644
+|--- a/main.c
+|+++ b/main.c
+--------------------------
+No file to patch.  Skipping patch.
+1 out of 1 hunk ignored
+checking file b/status.h
+patching file Makefile
+patching file main.c
+patching file status.h
+make: Entering directory '/tmp/.private/user/tmp.5AsY1Mzvrz/case.Hsa6nVtJ/work'
+cc    -o lab10-patchdemo main.c 
+make: Leaving directory '/tmp/.private/user/tmp.5AsY1Mzvrz/case.Hsa6nVtJ/work'
+PASS 5: source patch and strip level
+PASS=14 FAIL=0 SKIP=0
+OFFLINE_RC=0

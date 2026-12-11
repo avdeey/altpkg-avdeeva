@@ -1,0 +1,22 @@
+diff --git a/csvheader b/csvheader
+index 2cc3abc..5d5ca5c 100755
+--- a/csvheader
++++ b/csvheader
+@@ -29,10 +29,13 @@ while getopts "d:tq:r:" arg; do
+     esac
+ done
+ 
+-CSVQUOTE=`which csvquote` || CSVQUOTE="./csvquote"
+-if [ ! -f $CSVQUOTE ]; then
+-    echo "csvquote program not found. exiting"
++case "$0" in
++    */*) CSVQUOTE="${0%/*}/csvquote" ;;
++    *) CSVQUOTE=csvquote ;;
++esac
++if [ "$CSVQUOTE" != csvquote ] && [ ! -x "$CSVQUOTE" ]; then
++    printf '%s\n' 'csvquote program not found beside csvheader' >&2
+     exit 1
+ fi
+ 
+-$CSVQUOTE $@ | head -n 1 | tr "$DEL" '\n' | nl -ba | $CSVQUOTE -u -d "$DEL" -q "$QUO" -r "$REC"
++"$CSVQUOTE" "$@" | head -n 1 | tr "$DEL" '\n' | nl -ba | "$CSVQUOTE" -u -d "$DEL" -q "$QUO" -r "$REC"

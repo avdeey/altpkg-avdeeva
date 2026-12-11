@@ -1,0 +1,5 @@
+--- options.txt
++++ options.txt
+@@ -1 +1 @@
+-status=old
++status=new

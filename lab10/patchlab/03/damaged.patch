@@ -1,0 +1,20 @@
+--- work.txt
++++ work.txt
+@@ -90,6 +90,8 @@
+ incorrect context
+ incorrect context
+ incorrect context
++inserted near start
++additional local line
+ incorrect context
+ incorrect context
+ incorrect context
+@@ -20,7 +21,7 @@
+ line 20: default
+ line 21: default
+ line 22: default
+-line 23: default
++line 23: enabled
+ line 24: default
+ line 25: default
+ line 26: default

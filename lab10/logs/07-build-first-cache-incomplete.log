@@ -1,0 +1,14 @@
+mkdir: created directory '/tmp/.private/user/gear.2WId5QAp/out'
+gear: Extracted archive: csvquote-0.1.5.tar
+gear: Compressed file `csvquote-0.1.5.tar' using `gzip -9n'
+gear: Extracted file by pattern "0001-build-flags.patch": 0001-build-flags.patch
+gear: Extracted file by pattern "0002-destdir.patch": 0002-destdir.patch
+gear: Extracted file by pattern "0003-csvheader.patch": 0003-csvheader.patch
+gear: Extracted file by pattern "0004-test-exit.patch": 0004-test-exit.patch
+gear: Extracted file by pattern "csvquote-check.sh": csvquote-check.sh
+gear: Extracted specfile: csvquote.spec
+gear: Executing: gear-command-hasher hsh --apt-config=/home/user/.tmp/.private/lab10-build/apt-cache.conf --workdir=/home/user/.tmp/.private/lab10-build/csvquote-hsh-first --repo-bin=/home/user/.tmp/.private/lab10-build/csvquote-rpm-first
+gear-command-tar: Created output tarball: /tmp/.private/user/gear.2WId5QAp/work/pkg.tar
+gear-command-hasher: Executing: hsh --apt-config=/home/user/.tmp/.private/lab10-build/apt-cache.conf --workdir=/home/user/.tmp/.private/lab10-build/csvquote-hsh-first --repo-bin=/home/user/.tmp/.private/lab10-build/csvquote-rpm-first /tmp/.private/user/gear.2WId5QAp/work/pkg.tar
+
+GEAR_HSH_RC=1

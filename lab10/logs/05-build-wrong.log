@@ -1,0 +1,76 @@
+mkdir: created directory '/tmp/.private/user/gear.P2cytjIH/out'
+gear: Extracted archive: lab10-patchdemo-1.0.tar
+gear: Extracted file by pattern "status.patch": status.patch
+gear: Extracted specfile: lab10-patchdemo.spec
+gear: Executing: gear-command-hasher hsh --apt-config=/home/user/.tmp/.private/lab10-build/apt.conf --workdir=/home/user/.tmp/.private/lab10-build/hsh-build --repo-bin=/home/user/.tmp/.private/lab10-build/rpm-wrong
+gear-command-tar: Created output tarball: /tmp/.private/user/gear.P2cytjIH/work/pkg.tar
+gear-command-hasher: Executing: hsh --apt-config=/home/user/.tmp/.private/lab10-build/apt.conf --workdir=/home/user/.tmp/.private/lab10-build/hsh-build --repo-bin=/home/user/.tmp/.private/lab10-build/rpm-wrong /tmp/.private/user/gear.P2cytjIH/work/pkg.tar
+<86>Dec 10 23:58:06 userdel[182244]: delete user 'rooter'
+<86>Dec 10 23:58:06 groupadd[182251]: group added to /etc/group: name=rooter, GID=1003
+<86>Dec 10 23:58:06 groupadd[182251]: group added to /etc/gshadow: name=rooter
+<86>Dec 10 23:58:06 groupadd[182251]: new group: name=rooter, GID=1003
+<86>Dec 10 23:58:06 useradd[182257]: new user: name=rooter, UID=1003, GID=1003, home=/root, shell=/bin/bash, from=none
+<86>Dec 10 23:58:06 userdel[182267]: delete user 'builder'
+<86>Dec 10 23:58:06 userdel[182267]: removed shadow group 'builder' owned by 'builder'
+<86>Dec 10 23:58:06 groupadd[182274]: group added to /etc/group: name=builder, GID=1004
+<86>Dec 10 23:58:06 groupadd[182274]: group added to /etc/gshadow: name=builder
+<86>Dec 10 23:58:06 groupadd[182274]: new group: name=builder, GID=1004
+<86>Dec 10 23:58:06 useradd[182280]: new user: name=builder, UID=1004, GID=1004, home=/usr/src, shell=/bin/bash, from=none
+Building target platforms: x86_64
+Building for target x86_64
+Wrote: /usr/src/in/srpm/lab10-patchdemo-1.0-alt2.src.rpm (w1.gzdio)
+Installing lab10-patchdemo-1.0-alt2.src.rpm
+Building target platforms: x86_64
+Building for target x86_64
+Executing(%prep): /bin/sh -e /usr/src/tmp/rpmb-tmp.SAeQxP
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ rm -rf lab10-patchdemo-1.0
++ echo 'Source #0 (lab10-patchdemo-1.0.tar):'
+Source #0 (lab10-patchdemo-1.0.tar):
++ /bin/tar -xf /usr/src/RPM/SOURCES/lab10-patchdemo-1.0.tar
++ cd lab10-patchdemo-1.0
++ /bin/chmod -c -Rf u+rwX,go-w .
++ echo 'Patch #0 (status.patch):'
+Patch #0 (status.patch):
++ /usr/bin/patch -p0
+can't find file to patch at input line 5
+Perhaps you used the wrong -p or --strip option?
+The text leading up to this was:
+--------------------------
+|diff --git a/Makefile b/Makefile
+|index bbfc21f..316d078 100644
+|--- a/Makefile
+|+++ b/Makefile
+--------------------------
+File to patch: 
+Skip this patch? [y] 
+Skipping patch.
+1 out of 1 hunk ignored
+can't find file to patch at input line 17
+Perhaps you used the wrong -p or --strip option?
+The text leading up to this was:
+--------------------------
+|diff --git a/main.c b/main.c
+|index fc4ef0e..cf903cc 100644
+|--- a/main.c
+|+++ b/main.c
+--------------------------
+File to patch: 
+Skip this patch? [y] 
+Skipping patch.
+1 out of 1 hunk ignored
+patching file b/status.h
+error: Bad exit status from /usr/src/tmp/rpmb-tmp.SAeQxP (%prep)
+
+
+RPM build errors:
+    Bad exit status from /usr/src/tmp/rpmb-tmp.SAeQxP (%prep)
+Command exited with non-zero status 1
+0.04user 0.03system 0:00.08elapsed 95%CPU (0avgtext+0avgdata 5412maxresident)k
+344inputs+96outputs (1major+3776minor)pagefaults 0swaps
+hsh-rebuild: rebuild of `pkg.tar' failed.
+
+GEAR_HSH_RC=1

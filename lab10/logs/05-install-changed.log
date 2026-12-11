@@ -1,0 +1,27 @@
+lab10-patchdemo-1.0-alt2.x86_64
+hsh-install: changed working directory to `/home/user/.tmp/.private/lab10-build/csvquote-install-repeat'
+hsh-install: Locked working directory `/home/user/.tmp/.private/lab10-build/csvquote-install-repeat'
+Reading Package Lists...
+Building Dependency Tree...
+Selecting lab10-patchdemo for '/home/user/.tmp/.private/lab10-build/rpm-changed/lab10-patchdemo-1.0-alt2.x86_64.rpm'
+The following NEW packages will be installed:
+  lab10-patchdemo
+0 upgraded, 1 newly installed, 0 removed and 0 not upgraded.
+Need to get 0B/3585B of archives.
+After unpacking 14.6kB of additional disk space will be used.
+Executing RPM (hsh-rpmi-print-files -U -v -h -r /home/user/.tmp/.private/lab10-build/csvquote-install-repeat/aptbox --oldpackage)...
+/home/user/.tmp/.private/lab10-build/rpm-changed/lab10-patchdemo-1.0-alt2.x86_64.rpm
+Done.
+hsh-install: Calculated package file list.
+hsh-install: Acquiring lock for config file `/etc/hasher-priv/user.d/1000:1'...
+hsh-install: Locked config file `/etc/hasher-priv/user.d/1000:1'
+'/home/user/.tmp/.private/lab10-build/rpm-changed/lab10-patchdemo-1.0-alt2.x86_64.rpm' -> 'chroot/.in/lab10-patchdemo-1.0-alt2.x86_64.rpm'
+<13>Dec 11 01:30:24 rpmi: lab10-patchdemo-1.0-alt2 1796952373 installed
+hsh-install: Packages installation complete.
+Preparing packages...
+lab10-patchdemo-1.0-alt2.x86_64
+Running /usr/lib/rpm/posttrans-filetriggers
+hsh-install: RPM database updated.
+/usr/bin/lab10-patchdemo
+Report: patched
+OUTPUT_CMP_RC=0

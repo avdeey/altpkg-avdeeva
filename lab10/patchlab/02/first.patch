@@ -1,0 +1,11 @@
+--- work.txt
++++ work.txt
+@@ -5,7 +5,7 @@
+ setting 05: default
+ setting 06: default
+ setting 07: default
+-setting 08: default
++setting 08: enabled
+ setting 09: default
+ setting 10: default
+ setting 11: default

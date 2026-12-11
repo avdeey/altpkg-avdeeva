@@ -1,0 +1,21 @@
+diff -u work.txt work.txt
+--- work.txt
++++ work.txt
+@@ -21,7 +21,7 @@
+ line 21: default
+ line 22: default
+ line 23: default
+-line 24: default
++line 24: enabled
+ line 25: default
+ line 26: default
+ line 27: default
+@@ -31,7 +31,7 @@
+ line 31: default
+ line 32: default
+ line 33: default
+-line 34: default
++line 34: strict
+ line 35: default
+ line 36: default
+ line 37: default

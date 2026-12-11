@@ -1,0 +1,11 @@
+--- work.txt
++++ work.txt
+@@ -17,7 +17,7 @@
+ setting 17: default
+ setting 18: default
+ setting 19: default
+-setting 20: default
++setting 20: strict
+ setting 21: default
+ setting 22: default
+ setting 23: default

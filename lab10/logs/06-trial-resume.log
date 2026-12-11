@@ -1,0 +1,8 @@
+cc -Wall -g -O3 csvquote.c -o csvquote
+INITIAL_BUILD_RC=0
+/usr/bin/make
+/usr/bin/gcc
+install -m 755 csvquote /usr/bin
+install: cannot create regular file '/usr/bin/csvquote': Permission denied
+make: *** [Makefile:13: install] Error 1
+UPSTREAM_STAGED_INSTALL_RC=2

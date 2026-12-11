@@ -1,0 +1,20 @@
+diff --git a/notes.txt b/notes.txt
+new file mode 100644
+index 0000000..173c00e
+--- /dev/null
++++ b/notes.txt
+@@ -0,0 +1 @@
++Format: plain text
+diff --git a/work.txt b/work.txt
+index 508c71b..e68fccb 100644
+--- a/work.txt
++++ b/work.txt
+@@ -5,7 +5,7 @@ setting 04: default
+ setting 05: default
+ setting 06: default
+ setting 07: default
+-setting 08: default
++setting 08: enabled
+ setting 09: default
+ setting 10: default
+ setting 11: default

@@ -1,0 +1,31 @@
+diff original.txt one.txt -> normal.diff, rc=1
+diff -e original.txt one.txt -> editor.diff, rc=1
+diff -c original.txt one.txt -> context.diff, rc=1
+diff -u original.txt one.txt -> unified.diff, rc=1
+diff -u --label work.txt --label work.txt original.txt two.txt -> two.patch, rc=1
+--- work.txt
++++ work.txt
+@@ -2,7 +2,7 @@
+ line 02: original
+ line 03: original
+ line 04: original
+-line 05: original
++line 05: first change
+ line 06: original
+ line 07: original
+ line 08: original
+@@ -20,7 +20,7 @@
+ line 20: original
+ line 21: original
+ line 22: original
+-line 23: original
++line 23: second change
+ line 24: original
+ line 25: original
+ line 26: original
+Hunks: 2
+checking file work.txt
+patching file work.txt
+Forward cmp rc=0
+patching file work.txt
+Reverse cmp rc=0

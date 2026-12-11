@@ -1,0 +1,32 @@
+diff --git a/Makefile b/Makefile
+index bbfc21f..316d078 100644
+--- a/Makefile
++++ b/Makefile
+@@ -1,6 +1,6 @@
+ all: lab10-patchdemo
+ 
+-lab10-patchdemo: main.c
++lab10-patchdemo: main.c status.h
+ 	$(CC) $(CPPFLAGS) $(CFLAGS) $(LDFLAGS) -o $@ main.c $(LDLIBS)
+ 
+ install: lab10-patchdemo
+diff --git a/main.c b/main.c
+index fc4ef0e..cf903cc 100644
+--- a/main.c
++++ b/main.c
+@@ -1,6 +1,7 @@
+ #include <stdio.h>
++#include "status.h"
+ int main(void)
+ {
+-    puts("Report: ready");
++    puts(MESSAGE);
+     return 0;
+ }
+diff --git a/status.h b/status.h
+new file mode 100644
+index 0000000..d34a768
+--- /dev/null
++++ b/status.h
+@@ -0,0 +1 @@
++#define MESSAGE "Report: patched"

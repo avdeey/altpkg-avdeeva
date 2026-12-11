@@ -1,0 +1,19 @@
+From e78f503e62d7f90ea44af94b42b1c52094c87185 Mon Sep 17 00:00:00 2001
+From: avdeey <t.avdey.01@yandex.ru>
+Date: Fri, 11 Dec 2026 01:48:34 +0300
+Subject: [PATCH 3/3] Document settings persistence
+
+---
+ notes.txt | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/notes.txt b/notes.txt
+index 173c00e..33bc502 100644
+--- a/notes.txt
++++ b/notes.txt
+@@ -1 +1,2 @@
+ Format: plain text
++Settings persist across runs.
+-- 
+2.50.1
+

@@ -1,0 +1,11 @@
+--- original.txt	2026-12-11 01:46:32.619821500 +0300
++++ one.txt	2026-12-11 01:46:32.642821502 +0300
+@@ -2,7 +2,7 @@
+ line 02: original
+ line 03: original
+ line 04: original
+-line 05: original
++line 05: first change
+ line 06: original
+ line 07: original
+ line 08: original

@@ -1,0 +1,2 @@
+tar: src name=@name@-@version@
+copy: status.patch

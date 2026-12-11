@@ -1,0 +1,59 @@
+BASH_N_RC=0
+PASS 1: four diff formats
+PASS 1: exactly two hunks
+patching file work.txt
+patching file work.txt
+PASS 1: forward and reverse patch
+PASS 2: exact application
+PASS 2: fuzz and offset
+Hmm...  Looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- work.txt
+|+++ work.txt
+--------------------------
+patching file work.txt
+Using Plan A...
+Hunk #1 FAILED at 5.
+1 out of 1 hunk FAILED -- saving rejects to file work.txt.rej
+Hmm...  The next patch looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- work.txt
+|+++ work.txt
+--------------------------
+patching file work.txt
+Using Plan A...
+Hunk #1 succeeded at 17.
+done
+PASS 2: rejection and repair
+checking file work.txt
+checking file work.txt
+patching file work.txt
+patching file work.txt
+PASS 2: dry run and backup
+patching file work.txt
+patching file work.txt
+patching file work.txt
+patching file work.txt
+PASS 3: combinediff and cancelled change
+patching file work.txt
+PASS 3: interdiff
+patching file work.txt
+Hunk #1 FAILED at 90.
+1 out of 2 hunks FAILED -- saving rejects to file work.txt.rej
+patching file work.txt
+PASS 3: reject and rediff
+patching file work.txt
+PASS 3: lsdiff and filterdiff
+error: patch failed: work.txt:5
+error: work.txt: patch does not apply
+PASS 4: Git patch and strict context
+Applying: Enable setting 08 and document the format
+Applying: Set strict policy for setting 12
+Applying: Document settings persistence
+PASS 4: format-patch and am metadata
+cp: cannot stat '/home/user/work/altpkg-lab10/lab10/patchlab/05/.': No such file or directory
+FAIL 5: source patch and strip level
+PASS=13 FAIL=1 SKIP=0
+CHECK_PARTIAL_RC=1

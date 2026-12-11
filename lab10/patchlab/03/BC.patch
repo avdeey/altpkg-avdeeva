@@ -1,0 +1,11 @@
+--- work.txt
++++ work.txt
+@@ -21,7 +21,7 @@
+ line 21: default
+ line 22: default
+ line 23: default
+-line 24: default
++line 24: enabled
+ line 25: default
+ line 26: default
+ line 27: default

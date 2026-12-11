@@ -1,0 +1,90 @@
+=== Environment ===
+uid=1000(user) gid=1000(user) groups=1000(user),10(wheel),14(uucp),19(proc),22(cdrom),36(vmusers),71(floppy),80(cdwriter),81(audio),83(radio),100(users),944(hashman),951(usershares),959(camera),965(fuse),978(video),988(vboxsf),989(vboxadd),997(xgrp),998(scanner),1001(user_a),1002(user_b),1003(user_c),1004(user_d)
+NAME="ALT Workstation"
+VERSION="11.1"
+ID=altlinux
+VERSION_ID=11.1
+PRETTY_NAME="ALT Workstation 11.1 (Prometheus)"
+ANSI_COLOR="1;33"
+CPE_NAME="cpe:/o:alt:workstation:11.1"
+BUILD_ID="ALT Workstation 11.1"
+ALT_BRANCH_ID="p11"
+HOME_URL="https://basealt.ru/"
+BUG_REPORT_URL="https://bugs.altlinux.org/"
+DOCUMENTATION_URL="https://docs.altlinux.org/"
+SUPPORT_URL="https://support.basealt.ru/"
+LOGO=alt-distro-logo
+x86_64
+2
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.7Gi       260Mi       131Mi       2.3Gi       2.1Gi
+Swap:          7.7Gi       543Mi       7.1Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2        25G   24G   81M 100% /
+
+=== Hasher and repositories ===
+active
+rpm [p11] http://ftp.altlinux.org/pub/distributions/ALTLinux p11/branch/x86_64 classic
+rpm [p11] http://ftp.altlinux.org/pub/distributions/ALTLinux p11/branch/x86_64-i586 classic
+rpm [p11] http://ftp.altlinux.org/pub/distributions/ALTLinux p11/branch/noarch classic
+rpm [p11] http://ftp.altlinux.org/pub/distributions/ALTLinux p11/branch/x86_64 debuginfo
+
+=== Packages ===
+diffutils-3.10.0.207.774b-alt1.x86_64
+patch-2.7.6.0.27.7623-alt1.x86_64
+package patchutils is not installed
+git-core-2.50.1-alt1.x86_64
+gear-2.6.0-alt1.noarch
+hasher-1.7.7-alt1.noarch
+hasher-priv-2.0.14-alt1.x86_64
+rpm-4.13.0.1-alt45.x86_64
+rpm-build-4.0.4.212-alt1.x86_64
+package sisyphus_check is not installed
+gcc-13-alt1.x86_64
+make-4.4.0-alt2.x86_64
+autoconf-2.71-alt1.noarch
+automake-1.16-alt1.noarch
+package cmake is not installed
+package meson is not installed
+package ninja-build is not installed
+gdb-14.1.0.56.d739d4fd457-alt1.x86_64
+strace-6.16-alt1.x86_64
+
+=== Executables and owning packages ===
+diff               /usr/bin/diff                  diffutils-3.10.0.207.774b-alt1.x86_64
+cmp                /usr/bin/cmp                   diffutils-3.10.0.207.774b-alt1.x86_64
+patch              /usr/bin/patch                 patch-2.7.6.0.27.7623-alt1.x86_64
+Missing from PATH: combinediff
+Missing from PATH: interdiff
+Missing from PATH: rediff
+Missing from PATH: lsdiff
+Missing from PATH: filterdiff
+Missing from PATH: splitdiff
+git                /usr/bin/git                   git-core-2.50.1-alt1.x86_64
+gear               /usr/bin/gear                  gear-2.6.0-alt1.noarch
+gear-commit        /usr/bin/gear-commit           gear-2.6.0-alt1.noarch
+gear-hsh           /usr/bin/gear-hsh              gear-2.6.0-alt1.noarch
+gear-srpmimport    /usr/bin/gear-srpmimport       gear-2.6.0-alt1.noarch
+hsh                /usr/bin/hsh                   hasher-1.7.7-alt1.noarch
+Missing from PATH: hasher-priv
+Missing from PATH: hasher-privd
+rpm                /usr/bin/rpm                   rpm-4.13.0.1-alt45.x86_64
+rpm-4.13.0.1-alt45.x86_64
+rpmbuild           /usr/bin/rpmbuild              rpm-build-4.0.4.212-alt1.x86_64
+Missing from PATH: sisyphus_check
+Missing from PATH: buildreq
+gcc                /usr/bin/gcc                   gcc-common-1.4.28-alt1.x86_64
+make               /usr/bin/make                  make-4.4.0-alt2.x86_64
+autoconf           /usr/bin/autoconf              autoconf-common-0.3.2-alt1.noarch
+automake           /usr/bin/automake              automake-common-0.4.2-alt1.noarch
+Missing from PATH: cmake
+Missing from PATH: meson
+Missing from PATH: ninja
+gdb                /usr/bin/gdb                   gdb-14.1.0.56.d739d4fd457-alt1.x86_64
+strace             /usr/bin/strace                strace-6.16-alt1.x86_64
+ldd                /usr/bin/ldd                   glibc-utils-2.38.0.223.f053ff-alt1.p11.1.x86_64
+readelf            /usr/bin/readelf               binutils-2.41-alt1.x86_64
+nm                 /usr/bin/nm                    binutils-2.41-alt1.x86_64
+
+=== dev on GitHub ===
+5dd19c564613687cb2de1913eec7ad3f964c90a2	refs/heads/dev

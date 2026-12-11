@@ -1,0 +1,20 @@
+diff --git a/Makefile b/Makefile
+index 4283657..6ab84bb 100644
+--- a/Makefile
++++ b/Makefile
+@@ -17,9 +17,9 @@ install: $(EXE) $(EXTRA)
+ clean:
+ 	rm -f $(EXE)
+ 
+-test:
+-	@./$(EXE) testdata.csv > output.testdata.csv.temp
+-	@cmp output.testdata.csv output.testdata.csv.temp || echo "sanitize test failed"
+-	@./$(EXE) testdata.csv | ./$(EXE) -u > testdata.csv.temp
+-	@cmp testdata.csv testdata.csv.temp || echo "round-trip test failed"
+-	@rm output.testdata.csv.temp testdata.csv.temp
++test: $(EXE)
++	@set -e; tmp=$$(mktemp -d); trap 'rm -rf "$$tmp"' EXIT; \
++	./$(EXE) testdata.csv > "$$tmp/encoded"; \
++	cmp output.testdata.csv "$$tmp/encoded"; \
++	./$(EXE) -u "$$tmp/encoded" > "$$tmp/decoded"; \
++	cmp testdata.csv "$$tmp/decoded"

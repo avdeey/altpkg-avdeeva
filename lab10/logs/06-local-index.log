@@ -1,0 +1,41 @@
+Файловая система Размер Использовано  Дост Использовано% Cмонтировано в
+/dev/sda2           25G          24G   81M          100% /
+hsh version 1.7.7
+Written by Dmitry V. Levin <ldv@altlinux.org> et al.
+
+Copyright (C) 2003-2022  Dmitry V. Levin <ldv@altlinux.org>
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+/etc/hasher-priv
+/etc/rc.d/init.d/hasher-privd
+/run/hasher-priv
+/usr/libexec/hasher-priv
+/usr/libexec/hasher-priv/hasher-priv
+/usr/sbin/hasher-privd
+cmake - Cross-platform, open-source make system
+ninja-build - A small build system with a focus on speed
+patchutils - Набор программ для обработки патчей
+meson - High productivity build system
+sisyphus_check - package checker for Sisyphus
+W: Невозможно найти пакет sisyphus-check
+W: Невозможно найти пакет buildreq
+W: Невозможно найти пакет ninja
+Package: patchutils
+Installed Size: 189627
+Version: 0.4.2-alt1:p11+349338.100.1.1@1716721220
+Package: sisyphus_check
+Installed Size: 55005
+Version: 0.8.71-alt1:p11+383039.100.3.1@1749570640
+Package: cmake
+Installed Size: 20180561
+Version: 3.31.7-alt1.p11.1:p11+403032.1500.10.1@1769097360
+Package: meson
+Installed Size: 15724818
+Version: 1.9.1-alt1:p11+397499.100.3.1@1763729262
+Package: ninja-build
+Installed Size: 347250
+Version: 1:1.12.2-alt2.1:p11+384447.100.1.1@1747463018
+W: Невозможно найти пакет csvquote
+W: Невозможно найти пакет csvheader
+W: Невозможно найти пакет csv-quote
+E: Не найдено ни одного пакета

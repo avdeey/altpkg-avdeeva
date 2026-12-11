@@ -1,0 +1,81 @@
+a34f120 Enable setting 08 and document the format
+cf366d8 Add original settings
+diff --git a/notes.txt b/notes.txt
+new file mode 100644
+index 0000000..173c00e
+--- /dev/null
++++ b/notes.txt
+@@ -0,0 +1 @@
++Format: plain text
+diff --git a/work.txt b/work.txt
+index 508c71b..e68fccb 100644
+--- a/work.txt
++++ b/work.txt
+@@ -5,7 +5,7 @@ setting 04: default
+ setting 05: default
+ setting 06: default
+ setting 07: default
+-setting 08: default
++setting 08: enabled
+ setting 09: default
+ setting 10: default
+ setting 11: default
+--- /home/user/work/lab10-local/patchlab/04/original.txt	2026-12-11 01:48:31.484832252 +0300
++++ work.txt	2026-12-11 01:48:31.903832290 +0300
+@@ -5,7 +5,7 @@
+ setting 05: default
+ setting 06: default
+ setting 07: default
+-setting 08: default
++setting 08: enabled
+ setting 09: default
+ setting 10: default
+ setting 11: default
+HEAD is now at cf366d8 Add original settings
+Staged tree equals a34f120469a3e32214d3c961df57f594c0f73dc4, rc=0
+HEAD is now at cf366d8 Add original settings
+error: patch failed: work.txt:5
+error: work.txt: patch does not apply
+git apply --check rc=1
+Hmm...  Looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|diff --git a/notes.txt b/notes.txt
+|new file mode 100644
+|index 0000000..173c00e
+|--- /dev/null
+|+++ b/notes.txt
+--------------------------
+patching file notes.txt
+Using Plan A...
+Hunk #1 succeeded at 1.
+Hmm...  The next patch looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|diff --git a/work.txt b/work.txt
+|index 508c71b..e68fccb 100644
+|--- a/work.txt
+|+++ b/work.txt
+--------------------------
+patching file work.txt
+Using Plan A...
+Hunk #1 succeeded at 6 with fuzz 1 (offset 1 line).
+done
+Hunk #1 succeeded at 6 with fuzz 1 (offset 1 line).
+HEAD is now at a34f120 Enable setting 08 and document the format
+/home/user/work/lab10-local/patchlab/04/mail/0001-Enable-setting-08-and-document-the-format.patch
+/home/user/work/lab10-local/patchlab/04/mail/0002-Set-strict-policy-for-setting-12.patch
+/home/user/work/lab10-local/patchlab/04/mail/0003-Document-settings-persistence.patch
+Applying: Enable setting 08 and document the format
+Applying: Set strict policy for setting 12
+Applying: Document settings persistence
+avdeey <t.avdey.01@yandex.ru> 2026-12-11T01:48:32+03:00
+Enable setting 08 and document the format
+
+avdeey <t.avdey.01@yandex.ru> 2026-12-11T01:48:34+03:00
+Set strict policy for setting 12
+
+avdeey <t.avdey.01@yandex.ru> 2026-12-11T01:48:34+03:00
+Document settings persistence
+
+Final tree comparison rc=0

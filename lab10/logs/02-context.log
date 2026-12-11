@@ -1,0 +1,81 @@
+diff -u --label work.txt --label work.txt original.txt first.txt -> first.patch, rc=1
+diff -u --label work.txt --label work.txt first.txt exact.expected -> second.patch, rc=1
+Hmm...  Looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- work.txt
+|+++ work.txt
+--------------------------
+patching file work.txt
+Using Plan A...
+Hunk #1 succeeded at 5.
+Hmm...  The next patch looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- work.txt
+|+++ work.txt
+--------------------------
+patching file work.txt
+Using Plan A...
+Hunk #1 succeeded at 17.
+done
+Hmm...  Looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- work.txt
+|+++ work.txt
+--------------------------
+patching file work.txt
+Using Plan A...
+Hunk #1 succeeded at 7 with fuzz 1 (offset 2 lines).
+Hmm...  The next patch looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- work.txt
+|+++ work.txt
+--------------------------
+patching file work.txt
+Using Plan A...
+Hunk #1 succeeded at 19 (offset 2 lines).
+done
+Hunk #1 succeeded at 7 with fuzz 1 (offset 2 lines).
+Hmm...  Looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- work.txt
+|+++ work.txt
+--------------------------
+patching file work.txt
+Using Plan A...
+Hunk #1 FAILED at 5.
+1 out of 1 hunk FAILED -- saving rejects to file work.txt.rej
+Hmm...  The next patch looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- work.txt
+|+++ work.txt
+--------------------------
+patching file work.txt
+Using Plan A...
+Hunk #1 succeeded at 17.
+done
+Rejected application rc=1
+--- work.txt
++++ work.txt
+@@ -5,7 +5,7 @@
+ setting 05: default
+ setting 06: default
+ setting 07: default
+-setting 08: default
++setting 08: enabled
+ setting 09: default
+ setting 10: default
+ setting 11: default
+Manual repair cmp rc=0
+checking file work.txt
+checking file work.txt
+Before: 5f0577e8ff64b82b962a065907e7b88e4e31df3a972478d3b95f2766c2ee1127  work.txt
+After:  5f0577e8ff64b82b962a065907e7b88e4e31df3a972478d3b95f2766c2ee1127  work.txt
+patching file work.txt
+patching file work.txt
+Backup and patched file cmp rc=0

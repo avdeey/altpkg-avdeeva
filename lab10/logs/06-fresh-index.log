@@ -1,0 +1,41 @@
+Get:1 https://mirror.yandex.ru p11/branch/x86_64 release [4210B]
+Get:2 https://mirror.yandex.ru p11/branch/x86_64-i586 release [1665B]
+Get:3 https://mirror.yandex.ru p11/branch/noarch release [2831B]
+Fetched 8706B in 0s (73.7kB/s)
+Get:1 https://mirror.yandex.ru p11/branch/x86_64/classic pkglist [29.2MB]
+Get:2 https://mirror.yandex.ru p11/branch/x86_64/classic release [137B]
+Get:3 https://mirror.yandex.ru p11/branch/x86_64-i586/classic pkglist [19.9MB]
+Get:4 https://mirror.yandex.ru p11/branch/x86_64-i586/classic release [142B]
+Get:5 https://mirror.yandex.ru p11/branch/noarch/classic pkglist [7992kB]
+Get:6 https://mirror.yandex.ru p11/branch/noarch/classic release [137B]
+Fetched 57.1MB in 9s (6305kB/s)
+Reading Package Lists...
+Building Dependency Tree...
+
+=== Fresh index files ===
+total 301M
+-rw-r----- 1 user user    0 Dec 11 02:16 lock
+-rw-r--r-- 1 user user  80M Dec 10 21:30 mirror.yandex.ru_altlinux_p11_branch_noarch_base_pkglist.classic
+-rw-r--r-- 1 user user 2.8K Dec 10 21:30 mirror.yandex.ru_altlinux_p11_branch_noarch_base_release
+-rw-r--r-- 1 user user  137 Dec 10 21:30 mirror.yandex.ru_altlinux_p11_branch_noarch_base_release.classic
+-rw-r--r-- 1 user user  79M Dec 10 17:10 mirror.yandex.ru_altlinux_p11_branch_x86%5f64-i586_base_pkglist.classic
+-rw-r--r-- 1 user user 1.7K Dec 10 17:10 mirror.yandex.ru_altlinux_p11_branch_x86%5f64-i586_base_release
+-rw-r--r-- 1 user user  142 Dec 10 17:10 mirror.yandex.ru_altlinux_p11_branch_x86%5f64-i586_base_release.classic
+-rw-r--r-- 1 user user 144M Dec 10 21:39 mirror.yandex.ru_altlinux_p11_branch_x86%5f64_base_pkglist.classic
+-rw-r--r-- 1 user user 4.2K Dec 10 21:39 mirror.yandex.ru_altlinux_p11_branch_x86%5f64_base_release
+-rw-r--r-- 1 user user  137 Dec 10 21:39 mirror.yandex.ru_altlinux_p11_branch_x86%5f64_base_release.classic
+drwxr-xr-x 2 user user   40 Dec 11 02:16 partial
+
+apt-cache search csvquote|csvheader|csv-quote
+
+apt-cache search ^(nq|nqtail|nqterm)$
+
+apt-cache show csvquote csvheader csv-quote nq nqtail nqterm
+W: Unable to locate package csvquote
+W: Unable to locate package csvheader
+W: Unable to locate package csv-quote
+W: Unable to locate package nq
+W: Unable to locate package nqtail
+W: Unable to locate package nqterm
+E: No packages found
+apt-cache show rc=100

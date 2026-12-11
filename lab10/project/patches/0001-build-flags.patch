@@ -1,0 +1,21 @@
+diff --git a/Makefile b/Makefile
+index 20f8878..b3b9d1e 100644
+--- a/Makefile
++++ b/Makefile
+@@ -1,13 +1,13 @@
+ EXE=csvquote
+ EXTRA=csvheader
+-CFLAGS=-Wall -g -O3
++CFLAGS ?= -Wall -g -O3
+ 
+ BINDIR?=/usr/local/bin
+ 
+ all:	$(EXE)
+ 
+-$(EXE):
+-	$(CC) $(CFLAGS) $(EXE).c -o $(EXE)
++$(EXE): $(EXE).c dbg.h
++	$(CC) $(CPPFLAGS) $(CFLAGS) $(LDFLAGS) $(EXE).c -o $(EXE) $(LDLIBS)
+ 
+ install: $(EXE) $(EXTRA)
+ 	install -m 755 $(EXE) $(BINDIR)

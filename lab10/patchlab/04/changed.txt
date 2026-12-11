@@ -1,0 +1,16 @@
+setting 01: default
+setting 02: default
+setting 03: default
+setting 04: default
+setting 05: default
+setting 06: default
+setting 07: default
+setting 08: enabled
+setting 09: default
+setting 10: default
+setting 11: default
+setting 12: default
+setting 13: default
+setting 14: default
+setting 15: default
+setting 16: default

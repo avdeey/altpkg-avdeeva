@@ -1,0 +1,11 @@
+--- work.txt
++++ work.txt
+@@ -90,6 +90,8 @@
+ incorrect context
+ incorrect context
+ incorrect context
++inserted near start
++additional local line
+ incorrect context
+ incorrect context
+ incorrect context

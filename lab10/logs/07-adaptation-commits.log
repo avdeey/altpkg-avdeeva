@@ -1,0 +1,4 @@
+c9f1f31 Honor compiler and linker flags
+a2955fd Stage executables under DESTDIR
+9ca45c6 Resolve csvquote beside csvheader and preserve file arguments
+08b4668 Fail make test on content differences

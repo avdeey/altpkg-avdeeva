@@ -1,0 +1,219 @@
+--- work.txt
++++ work.txt
+@@ -5,7 +5,7 @@
+ line 05: default
+ line 06: default
+ line 07: default
+-line 08: default
++line 08: TEMP_VALUE
+ line 09: default
+ line 10: default
+ line 11: default
+--- work.txt
++++ work.txt
+@@ -21,7 +21,7 @@
+ line 21: default
+ line 22: default
+ line 23: default
+-line 24: default
++line 24: enabled
+ line 25: default
+ line 26: default
+ line 27: default
+--- work.txt
++++ work.txt
+@@ -5,7 +5,7 @@
+ line 05: default
+ line 06: default
+ line 07: default
+-line 08: TEMP_VALUE
++line 08: default
+ line 09: default
+ line 10: default
+ line 11: default
+@@ -31,7 +31,7 @@
+ line 31: default
+ line 32: default
+ line 33: default
+-line 34: default
++line 34: strict
+ line 35: default
+ line 36: default
+ line 37: default
+Hmm...  Looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|diff -u work.txt work.txt
+|--- work.txt
+|+++ work.txt
+--------------------------
+patching file work.txt
+Using Plan A...
+Hunk #1 succeeded at 5.
+Hunk #2 succeeded at 21.
+done
+Hmm...  Looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- work.txt
+|+++ work.txt
+--------------------------
+patching file work.txt
+Using Plan A...
+Hunk #1 succeeded at 5.
+done
+Hmm...  Looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- work.txt
+|+++ work.txt
+--------------------------
+patching file work.txt
+Using Plan A...
+Hunk #1 succeeded at 21.
+done
+Hmm...  Looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|diff -u work.txt work.txt
+|--- work.txt
+|+++ work.txt
+--------------------------
+patching file work.txt
+Using Plan A...
+Hunk #1 succeeded at 21.
+Hunk #2 succeeded at 31.
+done
+TEMP_VALUE absent in the combined patch and its output
+Hmm...  Looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|diff -u work.txt work.txt
+|--- work.txt
+|+++ work.txt
+--------------------------
+patching file work.txt
+Using Plan A...
+Hunk #1 succeeded at 5.
+done
+--- work.txt
++++ work.txt
+@@ -90,6 +90,8 @@
+ incorrect context
+ incorrect context
+ incorrect context
++inserted near start
++additional local line
+ incorrect context
+ incorrect context
+ incorrect context
+@@ -20,7 +21,7 @@
+ line 20: default
+ line 21: default
+ line 22: default
+-line 23: default
++line 23: enabled
+ line 24: default
+ line 25: default
+ line 26: default
+Hmm...  Looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- work.txt
+|+++ work.txt
+--------------------------
+patching file work.txt
+Using Plan A...
+Hunk #1 FAILED at 90.
+Hunk #2 succeeded at 20.
+1 out of 2 hunks FAILED -- saving rejects to file work.txt.rej
+done
+Damaged patch rc=1
+--- work.txt
++++ work.txt
+@@ -90,6 +90,8 @@
+ incorrect context
+ incorrect context
+ incorrect context
++inserted near start
++additional local line
+ incorrect context
+ incorrect context
+ incorrect context
+--- work.txt
++++ work.txt
+@@ -2,6 +2,8 @@
+ line 02: default
+ line 03: default
+ line 04: default
++inserted near start
++additional local line
+ line 05: default
+ line 06: default
+ line 07: default
+@@ -20,7 +22,7 @@
+ line 20: default
+ line 21: default
+ line 22: default
+-line 23: default
++line 23: enabled
+ line 24: default
+ line 25: default
+ line 26: default
+Hmm...  Looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- work.txt
+|+++ work.txt
+--------------------------
+patching file work.txt
+Using Plan A...
+Hunk #1 succeeded at 2.
+Hunk #2 succeeded at 22.
+done
+Repaired patch cmp rc=0
+options.txt
+work.txt
+Input contained no duplicate files; nothing to do
+multi.patch
+Hmm...  Looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- work.txt
+|+++ work.txt
+--------------------------
+patching file work.txt
+Using Plan A...
+Hunk #1 succeeded at 5.
+Hmm...  The next patch looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- options.txt
+|+++ options.txt
+--------------------------
+patching file options.txt
+Using Plan A...
+Hunk #1 succeeded at 1.
+done
+Hmm...  Looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- work.txt
+|+++ work.txt
+--------------------------
+patching file work.txt
+Using Plan A...
+Hunk #1 succeeded at 5.
+done
+Selected patch changed only work.txt
+work.txt
+options.txt
+Wrote >../multi.patch.part001.patch
+Wrote >../multi.patch.part002.patch
+work.txt
+options.txt
+-rw-r--r-- 1 user user 189 Dec 11 01:57 split/multi.patch.part001.patch
+-rw-r--r-- 1 user user  68 Dec 11 01:57 split/multi.patch.part002.patch
+split/multi.patch.part001.patch: work.txt
+split/multi.patch.part002.patch: options.txt
+FILTER_SPLIT_CMP_RC=0

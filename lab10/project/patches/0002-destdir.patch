@@ -1,0 +1,16 @@
+diff --git a/Makefile b/Makefile
+index b3b9d1e..4283657 100644
+--- a/Makefile
++++ b/Makefile
+@@ -10,8 +10,9 @@ $(EXE): $(EXE).c dbg.h
+ 	$(CC) $(CPPFLAGS) $(CFLAGS) $(LDFLAGS) $(EXE).c -o $(EXE) $(LDLIBS)
+ 
+ install: $(EXE) $(EXTRA)
+-	install -m 755 $(EXE) $(BINDIR)
+-	install -m 755 $(EXTRA) $(BINDIR)
++	install -d "$(DESTDIR)$(BINDIR)"
++	install -m 755 $(EXE) "$(DESTDIR)$(BINDIR)"
++	install -m 755 $(EXTRA) "$(DESTDIR)$(BINDIR)"
+ 
+ clean:
+ 	rm -f $(EXE)

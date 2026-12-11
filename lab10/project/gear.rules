@@ -1,0 +1,6 @@
+tar.gz: upstream name=@name@-@version@
+copy: 0001-build-flags.patch
+copy: 0002-destdir.patch
+copy: 0003-csvheader.patch
+copy: 0004-test-exit.patch
+copy: csvquote-check.sh

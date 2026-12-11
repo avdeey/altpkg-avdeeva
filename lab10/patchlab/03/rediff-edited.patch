@@ -1,0 +1,20 @@
+--- work.txt
++++ work.txt
+@@ -2,6 +2,7 @@
+ line 02: default
+ line 03: default
+ line 04: default
++inserted near start
++additional local line
+ line 05: default
+ line 06: default
+ line 07: default
+@@ -20,7 +21,7 @@
+ line 20: default
+ line 21: default
+ line 22: default
+-line 23: default
++line 23: enabled
+ line 24: default
+ line 25: default
+ line 26: default

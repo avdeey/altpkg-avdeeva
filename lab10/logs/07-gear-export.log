@@ -1,0 +1,8 @@
+gear: Extracted archive: csvquote-0.1.5.tar
+gear: Compressed file `csvquote-0.1.5.tar' using `gzip -9n'
+gear: Extracted file by pattern "0001-build-flags.patch": 0001-build-flags.patch
+gear: Extracted file by pattern "0002-destdir.patch": 0002-destdir.patch
+gear: Extracted file by pattern "0003-csvheader.patch": 0003-csvheader.patch
+gear: Extracted file by pattern "0004-test-exit.patch": 0004-test-exit.patch
+gear: Extracted file by pattern "csvquote-check.sh": csvquote-check.sh
+gear: Extracted specfile: csvquote.spec
